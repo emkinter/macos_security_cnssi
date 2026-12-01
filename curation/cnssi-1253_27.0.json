@@ -1,0 +1,23 @@
+{
+  "version" : "27.0",
+  "levels" : {
+    "high" : {
+      "auth_smartcard_certificate_trust_enforce_moderate" : {
+        "included" : false,
+        "reason" : "Select auth_smartcard_certificate_trust_enforce_high, matching the upstream 800-53r5_high_macos_27.0 baseline. Both variants map to IA-5(2) and SC-17; retaining both would specify conflicting trust settings. The high variant uses hard revocation checking and requires network availability."
+      }
+    },
+    "moderate" : {
+      "auth_smartcard_certificate_trust_enforce_high" : {
+        "included" : false,
+        "reason" : "Select auth_smartcard_certificate_trust_enforce_moderate, matching the upstream 800-53r5_moderate_macos_27.0 baseline. Both variants map to IA-5(2) and SC-17; retaining both would specify conflicting trust settings. The moderate variant uses soft revocation checking, so authentication succeeds when the OCSP or CRL server is unreachable."
+      }
+    },
+    "low" : {
+      "auth_smartcard_certificate_trust_enforce_high" : {
+        "included" : false,
+        "reason" : "Select auth_smartcard_certificate_trust_enforce_moderate. The upstream 800-53r5_low_macos_27.0 baseline includes neither variant, but CNSSI-1253 low selects SC-17 (CL, IL; IA-5(2) is selected only at moderate and high); the moderate variant is the less restrictive setting. Retaining both would specify conflicting trust settings."
+      }
+    }
+  }
+}

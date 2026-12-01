@@ -1,0 +1,1518 @@
+{
+  "baselineID" : "cnssi-1253_low_macos_27.0",
+  "codesByRule" : {
+    "audit_acls_files_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_acls_folders_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_auditd_enabled" : [
+      "CL",
+      "IL"
+    ],
+    "audit_configure_capacity_notify" : [
+      "AL"
+    ],
+    "audit_control_acls_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_control_group_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_control_mode_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_control_owner_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_failure_halt" : [
+      "AL"
+    ],
+    "audit_files_group_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_files_mode_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_files_owner_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_flags_aa_configure" : [
+      "CL",
+      "IL"
+    ],
+    "audit_flags_ad_configure" : [
+      "CL",
+      "IL"
+    ],
+    "audit_flags_ex_configure" : [
+      "CL",
+      "IL"
+    ],
+    "audit_flags_fd_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_flags_fm_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_flags_fm_failed_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_flags_fr_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_flags_fw_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_flags_lo_configure" : [
+      "CL",
+      "IL"
+    ],
+    "audit_folder_group_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_folder_owner_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_folders_mode_configure" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "audit_off_load_records" : [
+      "AL"
+    ],
+    "audit_retention_configure" : [
+      "AL"
+    ],
+    "audit_settings_failure_notify" : [
+      "AL"
+    ],
+    "auth_pam_login_smartcard_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "auth_pam_su_smartcard_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "auth_pam_sudo_smartcard_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "auth_smartcard_allow" : [
+      "CL",
+      "IL"
+    ],
+    "auth_smartcard_certificate_trust_enforce_moderate" : [
+      "CL",
+      "IL"
+    ],
+    "auth_smartcard_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "auth_ssh_password_authentication_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_addressbook_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_appleid_system_settings_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_bookmarks_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_calendar_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_drive_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_freeform_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_game_center_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_keychain_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_mail_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_notes_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_photos_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_private_relay_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_reminders_disable" : [
+      "CL",
+      "IL"
+    ],
+    "icloud_sync_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_access_control_mobile_devices" : [
+      "CL",
+      "IL"
+    ],
+    "os_account_modification_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_airdrop_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_allow_info_passed" : [
+      "CL",
+      "IL"
+    ],
+    "os_allow_prerelease_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_apple_intelligence_pcc_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_appleid_prompt_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_application_sandboxing" : [
+      "CL",
+      "IL"
+    ],
+    "os_asl_log_files_owner_group_configure" : [
+      "IL"
+    ],
+    "os_asl_log_files_permissions_configure" : [
+      "IL"
+    ],
+    "os_auth_peripherals" : [
+      "CL",
+      "IL"
+    ],
+    "os_authenticated_root_enable" : [
+      "CL",
+      "IL"
+    ],
+    "os_background_security_improvement_install_enable" : [
+      "CL",
+      "IL"
+    ],
+    "os_bluetooth_modification_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_bonjour_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_burn_support_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_calendar_app_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_call_recording_disable" : [
+      "IL"
+    ],
+    "os_certificate_authority_trust" : [
+      "CL",
+      "IL"
+    ],
+    "os_change_security_attributes" : [
+      "CL",
+      "IL"
+    ],
+    "os_config_data_install_enforce" : [
+      "IL"
+    ],
+    "os_continuous_monitoring" : [
+      "IL"
+    ],
+    "os_definition_lookup_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_dictation_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_erase_contents_and_settings_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_external_storage_access_defined" : [
+      "CL",
+      "IL"
+    ],
+    "os_facetime_app_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_filevault_autologin_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_firewall_default_deny_require" : [
+      "CL",
+      "IL"
+    ],
+    "os_gatekeeper_enable" : [
+      "IL"
+    ],
+    "os_genmoji_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_grant_privs" : [
+      "CL",
+      "IL"
+    ],
+    "os_handoff_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_home_folders_default" : [
+      "CL",
+      "IL"
+    ],
+    "os_home_folders_secure" : [
+      "CL",
+      "IL"
+    ],
+    "os_httpd_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_icloud_storage_prompt_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_identify_non-org_users" : [
+      "CL",
+      "IL"
+    ],
+    "os_image_playground_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_implement_cryptography" : [
+      "CL",
+      "IL"
+    ],
+    "os_information_validation" : [
+      "IL"
+    ],
+    "os_install_configuration_profile_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_install_log_retention_configure" : [
+      "AL"
+    ],
+    "os_iphone_mirroring_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_logical_access" : [
+      "CL",
+      "IL"
+    ],
+    "os_loginwindow_adminhostinfo_disabled" : [
+      "CL"
+    ],
+    "os_logoff_capability_and_message" : [
+      "CL",
+      "IL"
+    ],
+    "os_mail_smart_reply_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_mail_summary_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_malicious_code_prevention" : [
+      "IL"
+    ],
+    "os_managed_access_control_points" : [
+      "CL",
+      "IL"
+    ],
+    "os_mcx_disable_disable" : [
+      "IL"
+    ],
+    "os_mdm_require" : [
+      "IL"
+    ],
+    "os_messages_app_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_messages_summary_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_natural_language_editing_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_newsyslog_files_owner_group_configure" : [
+      "IL"
+    ],
+    "os_newsyslog_files_permissions_configure" : [
+      "IL"
+    ],
+    "os_nfsd_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_nonlocal_maintenance" : [
+      "IL"
+    ],
+    "os_notes_transcription_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_notes_transcription_summary_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_obscure_password" : [
+      "CL",
+      "IL"
+    ],
+    "os_on_device_dictation_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "os_parental_controls_enable" : [
+      "CL",
+      "IL"
+    ],
+    "os_password_hint_remove" : [
+      "CL"
+    ],
+    "os_password_proximity_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_password_sharing_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_photos_enhanced_search_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_policy_banner_loginwindow_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "os_policy_banner_ssh_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_policy_banner_ssh_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "os_predictable_behavior" : [
+      "IL"
+    ],
+    "os_prevent_priv_execution" : [
+      "CL",
+      "IL"
+    ],
+    "os_prevent_priv_functions" : [
+      "CL",
+      "IL"
+    ],
+    "os_prevent_unauthorized_disclosure" : [
+      "CL"
+    ],
+    "os_privacy_setup_prompt_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_prohibit_remote_activation_collab_devices" : [
+      "CL"
+    ],
+    "os_protect_dos_attacks" : [
+      "AL"
+    ],
+    "os_provide_disconnect_remote_access" : [
+      "CL",
+      "IL"
+    ],
+    "os_reauth_devices_change_authenticators" : [
+      "CL",
+      "IL"
+    ],
+    "os_reauth_privilege" : [
+      "CL",
+      "IL"
+    ],
+    "os_reauth_users_change_authenticators" : [
+      "CL",
+      "IL"
+    ],
+    "os_recovery_lock_enable" : [
+      "CL",
+      "IL"
+    ],
+    "os_remove_software_components_after_updates" : [
+      "IL"
+    ],
+    "os_required_crypto_module" : [
+      "CL",
+      "IL"
+    ],
+    "os_root_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_safari_reader_summary_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_screensaver_loginwindow_enforce" : [
+      "CL"
+    ],
+    "os_screenshots_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_secure_enclave" : [
+      "CL",
+      "IL"
+    ],
+    "os_secure_name_resolution" : [
+      "IL"
+    ],
+    "os_separate_functionality" : [
+      "IL"
+    ],
+    "os_setup_assistant_filevault_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "os_sip_enable" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "os_siri_prompt_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_skip_apple_intelligence_enable" : [
+      "CL",
+      "IL"
+    ],
+    "os_skip_screen_time_prompt_enable" : [
+      "CL",
+      "IL"
+    ],
+    "os_skip_unlock_with_watch_enable" : [
+      "CL",
+      "IL"
+    ],
+    "os_ssh_fips_compliant" : [
+      "CL",
+      "IL"
+    ],
+    "os_ssh_pqc_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_ssh_server_alive_count_max_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_ssh_server_alive_interval_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_sshd_channel_timeout_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_sshd_client_alive_count_max_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_sshd_client_alive_interval_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_sshd_fips_compliant" : [
+      "CL",
+      "IL"
+    ],
+    "os_sshd_login_grace_time_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_sshd_per_source_penalties_configure" : [
+      "AL"
+    ],
+    "os_sshd_permit_root_login_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_sshd_pqc_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_sshd_unused_connection_timeout_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_store_encrypted_passwords" : [
+      "CL",
+      "IL"
+    ],
+    "os_sudo_log_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "os_sudoers_timestamp_type_configure" : [
+      "CL",
+      "IL"
+    ],
+    "os_system_read_only" : [
+      "IL"
+    ],
+    "os_tftpd_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_time_server_enabled" : [
+      "IL"
+    ],
+    "os_touchid_prompt_disable" : [
+      "IL"
+    ],
+    "os_unique_identification" : [
+      "CL",
+      "IL"
+    ],
+    "os_unlock_active_user_session_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_user_app_installation_prohibit" : [
+      "CL",
+      "IL"
+    ],
+    "os_uucp_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_verify_remote_disconnection" : [
+      "IL"
+    ],
+    "os_visual_intelligence_disable" : [
+      "CL",
+      "IL"
+    ],
+    "os_writing_tools_disable" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_account_lockout_enforce" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "pwpolicy_account_lockout_timeout_enforce" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "pwpolicy_alpha_numeric_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_custom_regex_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_force_password_change" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_history_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_lower_case_character_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_max_lifetime_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_minimum_length_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_minimum_lifetime_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_simple_sequence_disable" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_special_character_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "pwpolicy_upper_case_character_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_admin_group_membership_defined" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_airplay_receiver_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_apple_watch_unlock_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_automatic_login_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_automatic_logout_enforce" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "system_settings_background_security_improvement_removal_disable" : [
+      "IL"
+    ],
+    "system_settings_biometric_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_bluetooth_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_bluetooth_settings_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_bluetooth_sharing_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_content_caching_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_critical_update_install_enforce" : [
+      "IL"
+    ],
+    "system_settings_diagnostics_reports_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_external_intelligence_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_external_intelligence_sign_in_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_filevault_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_find_my_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_firewall_enable" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "system_settings_firewall_stealth_mode_enable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_gatekeeper_identified_developers_allowed" : [
+      "IL"
+    ],
+    "system_settings_gatekeeper_override_disallow" : [
+      "IL"
+    ],
+    "system_settings_guest_access_smb_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_guest_account_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_hot_corners_disable" : [
+      "CL"
+    ],
+    "system_settings_hot_corners_secure" : [
+      "CL"
+    ],
+    "system_settings_improve_assistive_voice_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_improve_search_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_improve_siri_dictation_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_internet_accounts_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_internet_sharing_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_location_services_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_loginwindow_prompt_username_password_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_media_sharing_disabled" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_password_hints_disable" : [
+      "CL"
+    ],
+    "system_settings_personalized_advertising_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_printer_sharing_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_rae_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_remote_management_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_screen_sharing_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_screensaver_ask_for_password_delay_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_screensaver_password_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_screensaver_timeout_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_siri_ai_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_siri_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_siri_settings_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_smbd_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_softwareupdate_current" : [
+      "IL"
+    ],
+    "system_settings_ssh_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_ssh_enable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_system_wide_preferences_configure" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_time_server_configure" : [
+      "IL"
+    ],
+    "system_settings_time_server_enforce" : [
+      "IL"
+    ],
+    "system_settings_token_removal_enforce" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_touch_id_settings_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_usb_restricted_mode" : [
+      "CL",
+      "IL",
+      "AL"
+    ],
+    "system_settings_wallet_applepay_settings_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_wifi_disable" : [
+      "CL",
+      "IL"
+    ],
+    "system_settings_wifi_disable_when_connected_to_ethernet" : [
+      "CL",
+      "IL"
+    ]
+  },
+  "curationDigest" : "9c6b26707b8f3e380e75598547a2bd45a118425b8103b862eac89d5346172567",
+  "excludedRules" : {
+    "auth_smartcard_certificate_trust_enforce_high" : "Select auth_smartcard_certificate_trust_enforce_moderate. The upstream 800-53r5_low_macos_27.0 baseline includes neither variant, but CNSSI-1253 low selects IA-5(2) and SC-17; the moderate variant is the less restrictive setting. Retaining both would specify conflicting trust settings."
+  },
+  "manifest" : {
+    "baselineID" : "cnssi-1253_low_macos_27.0",
+    "exclusions" : {
+      "auth_smartcard_certificate_trust_enforce_high" : "Select auth_smartcard_certificate_trust_enforce_moderate. The upstream 800-53r5_low_macos_27.0 baseline includes neither variant, but CNSSI-1253 low selects IA-5(2) and SC-17; the moderate variant is the less restrictive setting. Retaining both would specify conflicting trust settings."
+    },
+    "framework" : "cnssi-1253",
+    "mappingInputs" : [
+      {
+        "filename" : "cnssi-1253_availability_low.csv",
+        "id" : "availability",
+        "sha256" : "99cd46b243a10f4bd0bf2c42627ff6c84c04b75c33b84e37d816389670422c8d"
+      },
+      {
+        "filename" : "cnssi-1253_confidentiality_low.csv",
+        "id" : "confidentiality",
+        "sha256" : "6c9a880bb7fa9edd77839703c8a5c3da86c339a8f22cd3e9de234e041ed1c33d"
+      },
+      {
+        "filename" : "cnssi-1253_integrity_low.csv",
+        "id" : "integrity",
+        "sha256" : "a9ba42f96e14e8c2f43197742a65d08cdd6e98ad69a0112083f43ff4f1135351"
+      }
+    ],
+    "packageVersion" : "0.6.0-dev",
+    "repositoryPath" : "../macos_security",
+    "repositoryRevision" : "cc1cc8c857fab06877e7fc5cb52ae217efdea1fc",
+    "ruleCount" : 245,
+    "rulesSHA256" : "0c760fe2be8f3ecd437a83921aaf7a04380fd3b760c694e74ba0b8592c951482",
+    "schemaSHA256" : {
+      "mscp_baseline.json" : "a656649738d836b24196f1dd1a19698cb0b6801b362aa3712a8c5373839af541",
+      "mscp_rule.json" : "0010ffe1de6a48c5ecb4016bab9e35ee4723df0b0214c13bebb902ca36498bd2"
+    },
+    "targetVersion" : "27.0"
+  },
+  "mappingDigest" : "9f307b6e9e1a76f46c4a6e2474458f479ddad776334490fc6238c388b832c125",
+  "organizationDefinedValueRules" : [
+
+  ],
+  "outputPath" : "builds/macos_27.0_cnssi-1253/cnssi-1253_low",
+  "profile" : {
+    "availability" : "low",
+    "confidentiality" : "low",
+    "integrity" : "low"
+  },
+  "ruleIDs" : [
+    "audit_acls_files_configure",
+    "audit_acls_folders_configure",
+    "audit_auditd_enabled",
+    "audit_configure_capacity_notify",
+    "audit_control_acls_configure",
+    "audit_control_group_configure",
+    "audit_control_mode_configure",
+    "audit_control_owner_configure",
+    "audit_failure_halt",
+    "audit_files_group_configure",
+    "audit_files_mode_configure",
+    "audit_files_owner_configure",
+    "audit_flags_aa_configure",
+    "audit_flags_ad_configure",
+    "audit_flags_ex_configure",
+    "audit_flags_fd_configure",
+    "audit_flags_fm_configure",
+    "audit_flags_fm_failed_configure",
+    "audit_flags_fr_configure",
+    "audit_flags_fw_configure",
+    "audit_flags_lo_configure",
+    "audit_folder_group_configure",
+    "audit_folder_owner_configure",
+    "audit_folders_mode_configure",
+    "audit_off_load_records",
+    "audit_retention_configure",
+    "audit_settings_failure_notify",
+    "auth_pam_login_smartcard_enforce",
+    "auth_pam_su_smartcard_enforce",
+    "auth_pam_sudo_smartcard_enforce",
+    "auth_smartcard_allow",
+    "auth_smartcard_certificate_trust_enforce_moderate",
+    "auth_smartcard_enforce",
+    "auth_ssh_password_authentication_disable",
+    "icloud_addressbook_disable",
+    "icloud_appleid_system_settings_disable",
+    "icloud_bookmarks_disable",
+    "icloud_calendar_disable",
+    "icloud_drive_disable",
+    "icloud_freeform_disable",
+    "icloud_game_center_disable",
+    "icloud_keychain_disable",
+    "icloud_mail_disable",
+    "icloud_notes_disable",
+    "icloud_photos_disable",
+    "icloud_private_relay_disable",
+    "icloud_reminders_disable",
+    "icloud_sync_disable",
+    "os_access_control_mobile_devices",
+    "os_account_modification_disable",
+    "os_airdrop_disable",
+    "os_allow_info_passed",
+    "os_allow_prerelease_disable",
+    "os_apple_intelligence_pcc_disable",
+    "os_appleid_prompt_disable",
+    "os_application_sandboxing",
+    "os_asl_log_files_owner_group_configure",
+    "os_asl_log_files_permissions_configure",
+    "os_auth_peripherals",
+    "os_authenticated_root_enable",
+    "os_background_security_improvement_install_enable",
+    "os_bluetooth_modification_disable",
+    "os_bonjour_disable",
+    "os_burn_support_disable",
+    "os_calendar_app_disable",
+    "os_call_recording_disable",
+    "os_certificate_authority_trust",
+    "os_change_security_attributes",
+    "os_config_data_install_enforce",
+    "os_continuous_monitoring",
+    "os_definition_lookup_disable",
+    "os_dictation_disable",
+    "os_erase_contents_and_settings_disable",
+    "os_external_storage_access_defined",
+    "os_facetime_app_disable",
+    "os_filevault_autologin_disable",
+    "os_firewall_default_deny_require",
+    "os_gatekeeper_enable",
+    "os_genmoji_disable",
+    "os_grant_privs",
+    "os_handoff_disable",
+    "os_home_folders_default",
+    "os_home_folders_secure",
+    "os_httpd_disable",
+    "os_icloud_storage_prompt_disable",
+    "os_identify_non-org_users",
+    "os_image_playground_disable",
+    "os_implement_cryptography",
+    "os_information_validation",
+    "os_install_configuration_profile_disable",
+    "os_install_log_retention_configure",
+    "os_iphone_mirroring_disable",
+    "os_logical_access",
+    "os_loginwindow_adminhostinfo_disabled",
+    "os_logoff_capability_and_message",
+    "os_mail_smart_reply_disable",
+    "os_mail_summary_disable",
+    "os_malicious_code_prevention",
+    "os_managed_access_control_points",
+    "os_mcx_disable_disable",
+    "os_mdm_require",
+    "os_messages_app_disable",
+    "os_messages_summary_disable",
+    "os_natural_language_editing_disable",
+    "os_newsyslog_files_owner_group_configure",
+    "os_newsyslog_files_permissions_configure",
+    "os_nfsd_disable",
+    "os_nonlocal_maintenance",
+    "os_notes_transcription_disable",
+    "os_notes_transcription_summary_disable",
+    "os_obscure_password",
+    "os_on_device_dictation_enforce",
+    "os_parental_controls_enable",
+    "os_password_hint_remove",
+    "os_password_proximity_disable",
+    "os_password_sharing_disable",
+    "os_photos_enhanced_search_disable",
+    "os_policy_banner_loginwindow_enforce",
+    "os_policy_banner_ssh_configure",
+    "os_policy_banner_ssh_enforce",
+    "os_predictable_behavior",
+    "os_prevent_priv_execution",
+    "os_prevent_priv_functions",
+    "os_prevent_unauthorized_disclosure",
+    "os_privacy_setup_prompt_disable",
+    "os_prohibit_remote_activation_collab_devices",
+    "os_protect_dos_attacks",
+    "os_provide_disconnect_remote_access",
+    "os_reauth_devices_change_authenticators",
+    "os_reauth_privilege",
+    "os_reauth_users_change_authenticators",
+    "os_recovery_lock_enable",
+    "os_remove_software_components_after_updates",
+    "os_required_crypto_module",
+    "os_root_disable",
+    "os_safari_reader_summary_disable",
+    "os_screensaver_loginwindow_enforce",
+    "os_screenshots_disable",
+    "os_secure_enclave",
+    "os_secure_name_resolution",
+    "os_separate_functionality",
+    "os_setup_assistant_filevault_enforce",
+    "os_sip_enable",
+    "os_siri_prompt_disable",
+    "os_skip_apple_intelligence_enable",
+    "os_skip_screen_time_prompt_enable",
+    "os_skip_unlock_with_watch_enable",
+    "os_ssh_fips_compliant",
+    "os_ssh_pqc_configure",
+    "os_ssh_server_alive_count_max_configure",
+    "os_ssh_server_alive_interval_configure",
+    "os_sshd_channel_timeout_configure",
+    "os_sshd_client_alive_count_max_configure",
+    "os_sshd_client_alive_interval_configure",
+    "os_sshd_fips_compliant",
+    "os_sshd_login_grace_time_configure",
+    "os_sshd_per_source_penalties_configure",
+    "os_sshd_permit_root_login_configure",
+    "os_sshd_pqc_configure",
+    "os_sshd_unused_connection_timeout_configure",
+    "os_store_encrypted_passwords",
+    "os_sudo_log_enforce",
+    "os_sudoers_timestamp_type_configure",
+    "os_system_read_only",
+    "os_tftpd_disable",
+    "os_time_server_enabled",
+    "os_touchid_prompt_disable",
+    "os_unique_identification",
+    "os_unlock_active_user_session_disable",
+    "os_user_app_installation_prohibit",
+    "os_uucp_disable",
+    "os_verify_remote_disconnection",
+    "os_visual_intelligence_disable",
+    "os_writing_tools_disable",
+    "pwpolicy_account_lockout_enforce",
+    "pwpolicy_account_lockout_timeout_enforce",
+    "pwpolicy_alpha_numeric_enforce",
+    "pwpolicy_custom_regex_enforce",
+    "pwpolicy_force_password_change",
+    "pwpolicy_history_enforce",
+    "pwpolicy_lower_case_character_enforce",
+    "pwpolicy_max_lifetime_enforce",
+    "pwpolicy_minimum_length_enforce",
+    "pwpolicy_minimum_lifetime_enforce",
+    "pwpolicy_simple_sequence_disable",
+    "pwpolicy_special_character_enforce",
+    "pwpolicy_upper_case_character_enforce",
+    "system_settings_admin_group_membership_defined",
+    "system_settings_airplay_receiver_disable",
+    "system_settings_apple_watch_unlock_disable",
+    "system_settings_automatic_login_disable",
+    "system_settings_automatic_logout_enforce",
+    "system_settings_background_security_improvement_removal_disable",
+    "system_settings_biometric_disable",
+    "system_settings_bluetooth_disable",
+    "system_settings_bluetooth_settings_disable",
+    "system_settings_bluetooth_sharing_disable",
+    "system_settings_content_caching_disable",
+    "system_settings_critical_update_install_enforce",
+    "system_settings_diagnostics_reports_disable",
+    "system_settings_external_intelligence_disable",
+    "system_settings_external_intelligence_sign_in_disable",
+    "system_settings_filevault_enforce",
+    "system_settings_find_my_disable",
+    "system_settings_firewall_enable",
+    "system_settings_firewall_stealth_mode_enable",
+    "system_settings_gatekeeper_identified_developers_allowed",
+    "system_settings_gatekeeper_override_disallow",
+    "system_settings_guest_access_smb_disable",
+    "system_settings_guest_account_disable",
+    "system_settings_hot_corners_disable",
+    "system_settings_hot_corners_secure",
+    "system_settings_improve_assistive_voice_disable",
+    "system_settings_improve_search_disable",
+    "system_settings_improve_siri_dictation_disable",
+    "system_settings_internet_accounts_disable",
+    "system_settings_internet_sharing_disable",
+    "system_settings_location_services_disable",
+    "system_settings_loginwindow_prompt_username_password_enforce",
+    "system_settings_media_sharing_disabled",
+    "system_settings_password_hints_disable",
+    "system_settings_personalized_advertising_disable",
+    "system_settings_printer_sharing_disable",
+    "system_settings_rae_disable",
+    "system_settings_remote_management_disable",
+    "system_settings_screen_sharing_disable",
+    "system_settings_screensaver_ask_for_password_delay_enforce",
+    "system_settings_screensaver_password_enforce",
+    "system_settings_screensaver_timeout_enforce",
+    "system_settings_siri_ai_disable",
+    "system_settings_siri_disable",
+    "system_settings_siri_settings_disable",
+    "system_settings_smbd_disable",
+    "system_settings_softwareupdate_current",
+    "system_settings_ssh_disable",
+    "system_settings_ssh_enable",
+    "system_settings_system_wide_preferences_configure",
+    "system_settings_time_server_configure",
+    "system_settings_time_server_enforce",
+    "system_settings_token_removal_enforce",
+    "system_settings_touch_id_settings_disable",
+    "system_settings_usb_restricted_mode",
+    "system_settings_wallet_applepay_settings_disable",
+    "system_settings_wifi_disable",
+    "system_settings_wifi_disable_when_connected_to_ethernet"
+  ],
+  "schemaVersion" : 1,
+  "target" : {
+    "platform" : "macOS",
+    "version" : "27.0"
+  },
+  "unmatchedControls" : {
+    "AC-1" : "policy-and-procedures",
+    "AC-14" : "no-rule",
+    "AC-17(4)" : "no-rule",
+    "AC-17(6)" : "no-rule",
+    "AC-19(5)" : "no-rule",
+    "AC-2(13)" : "no-rule",
+    "AC-2(7)" : "no-rule",
+    "AC-20(2)" : "no-rule",
+    "AC-20(3)" : "no-rule",
+    "AC-22" : "no-rule",
+    "AC-5" : "no-rule",
+    "AC-6(7)" : "no-rule",
+    "AT-1" : "policy-and-procedures",
+    "AT-2" : "no-rule",
+    "AT-2(2)" : "no-rule",
+    "AT-2(3)" : "no-rule",
+    "AT-2(4)" : "no-rule",
+    "AT-2(5)" : "no-rule",
+    "AT-3" : "no-rule",
+    "AT-3(1)" : "no-rule",
+    "AT-3(2)" : "no-rule",
+    "AT-4" : "no-rule",
+    "AU-1" : "policy-and-procedures",
+    "AU-11(1)" : "no-rule",
+    "AU-14" : "no-rule",
+    "AU-14(3)" : "no-rule",
+    "AU-6" : "no-rule",
+    "AU-6(1)" : "no-rule",
+    "AU-6(3)" : "no-rule",
+    "AU-6(4)" : "no-rule",
+    "AU-9(4)" : "no-rule",
+    "CA-1" : "policy-and-procedures",
+    "CA-2" : "no-rule",
+    "CA-2(1)" : "no-rule",
+    "CA-3" : "no-rule",
+    "CA-5" : "no-rule",
+    "CA-6" : "no-rule",
+    "CA-7" : "no-rule",
+    "CA-7(3)" : "no-rule",
+    "CA-7(4)" : "no-rule",
+    "CA-7(5)" : "no-rule",
+    "CA-9" : "no-rule",
+    "CM-1" : "policy-and-procedures",
+    "CM-10" : "no-rule",
+    "CM-10(1)" : "no-rule",
+    "CM-3" : "no-rule",
+    "CM-3(4)" : "no-rule",
+    "CM-3(6)" : "no-rule",
+    "CM-3(7)" : "no-rule",
+    "CM-4" : "no-rule",
+    "CM-5(5)" : "no-rule",
+    "CM-7(3)" : "no-rule",
+    "CM-7(8)" : "no-rule",
+    "CM-7(9)" : "no-rule",
+    "CM-8" : "no-rule",
+    "CM-8(2)" : "no-rule",
+    "CM-9" : "no-rule",
+    "CP-1" : "policy-and-procedures",
+    "CP-10" : "no-rule",
+    "CP-2" : "no-rule",
+    "CP-3" : "no-rule",
+    "CP-4" : "no-rule",
+    "CP-9" : "no-rule",
+    "CP-9(8)" : "no-rule",
+    "IA-1" : "policy-and-procedures",
+    "IA-12" : "no-rule",
+    "IA-12(1)" : "no-rule",
+    "IA-12(2)" : "no-rule",
+    "IA-12(3)" : "no-rule",
+    "IA-4(4)" : "no-rule",
+    "IA-4(9)" : "no-rule",
+    "IA-5(14)" : "no-rule",
+    "IA-5(16)" : "no-rule",
+    "IA-5(7)" : "no-rule",
+    "IA-5(8)" : "no-rule",
+    "IA-8(1)" : "no-rule",
+    "IA-8(2)" : "no-rule",
+    "IA-8(4)" : "no-rule",
+    "IA-9" : "no-rule",
+    "IR-1" : "policy-and-procedures",
+    "IR-2" : "no-rule",
+    "IR-3" : "no-rule",
+    "IR-4" : "no-rule",
+    "IR-4(14)" : "no-rule",
+    "IR-4(4)" : "no-rule",
+    "IR-4(6)" : "no-rule",
+    "IR-4(7)" : "no-rule",
+    "IR-4(8)" : "no-rule",
+    "IR-5" : "no-rule",
+    "IR-6" : "no-rule",
+    "IR-6(2)" : "no-rule",
+    "IR-6(3)" : "no-rule",
+    "IR-7" : "no-rule",
+    "IR-7(2)" : "no-rule",
+    "IR-8" : "no-rule",
+    "IR-9" : "no-rule",
+    "IR-9(2)" : "no-rule",
+    "IR-9(4)" : "no-rule",
+    "MA-1" : "policy-and-procedures",
+    "MA-2" : "no-rule",
+    "MA-3" : "no-rule",
+    "MA-3(2)" : "no-rule",
+    "MA-3(3)" : "no-rule",
+    "MA-3(4)" : "no-rule",
+    "MA-3(5)" : "no-rule",
+    "MA-3(6)" : "no-rule",
+    "MA-4(3)" : "no-rule",
+    "MA-4(6)" : "no-rule",
+    "MA-5" : "no-rule",
+    "MP-1" : "policy-and-procedures",
+    "MP-2" : "no-rule",
+    "MP-3" : "no-rule",
+    "MP-4" : "no-rule",
+    "MP-5" : "no-rule",
+    "MP-6" : "no-rule",
+    "PE-1" : "policy-and-procedures",
+    "PE-12" : "no-rule",
+    "PE-13" : "no-rule",
+    "PE-14" : "no-rule",
+    "PE-15" : "no-rule",
+    "PE-16" : "no-rule",
+    "PE-2" : "no-rule",
+    "PE-22" : "no-rule",
+    "PE-23" : "no-rule",
+    "PE-3" : "no-rule",
+    "PE-3(1)" : "no-rule",
+    "PE-6" : "no-rule",
+    "PE-8" : "no-rule",
+    "PE-8(3)" : "no-rule",
+    "PL-1" : "policy-and-procedures",
+    "PL-10" : "no-rule",
+    "PL-11" : "no-rule",
+    "PL-2" : "no-rule",
+    "PL-4" : "no-rule",
+    "PL-4(1)" : "no-rule",
+    "PL-7" : "no-rule",
+    "PL-8" : "no-rule",
+    "PL-8(1)" : "no-rule",
+    "PL-8(2)" : "no-rule",
+    "PL-9" : "no-rule",
+    "PS-1" : "policy-and-procedures",
+    "PS-2" : "no-rule",
+    "PS-3" : "no-rule",
+    "PS-3(4)" : "no-rule",
+    "PS-4" : "no-rule",
+    "PS-4(1)" : "no-rule",
+    "PS-5" : "no-rule",
+    "PS-6" : "no-rule",
+    "PS-6(3)" : "no-rule",
+    "PS-7" : "no-rule",
+    "PS-8" : "no-rule",
+    "PS-9" : "no-rule",
+    "RA-1" : "policy-and-procedures",
+    "RA-10" : "no-rule",
+    "RA-2" : "no-rule",
+    "RA-3" : "no-rule",
+    "RA-3(1)" : "no-rule",
+    "RA-3(2)" : "no-rule",
+    "RA-3(3)" : "no-rule",
+    "RA-5" : "no-rule",
+    "RA-5(11)" : "no-rule",
+    "RA-5(2)" : "no-rule",
+    "RA-5(4)" : "no-rule",
+    "RA-5(5)" : "no-rule",
+    "RA-7" : "no-rule",
+    "SA-1" : "policy-and-procedures",
+    "SA-10" : "no-rule",
+    "SA-10(1)" : "no-rule",
+    "SA-10(3)" : "no-rule",
+    "SA-10(7)" : "no-rule",
+    "SA-15" : "no-rule",
+    "SA-2" : "no-rule",
+    "SA-21" : "no-rule",
+    "SA-22" : "no-rule",
+    "SA-3" : "no-rule",
+    "SA-3(1)" : "no-rule",
+    "SA-3(2)" : "no-rule",
+    "SA-3(3)" : "no-rule",
+    "SA-4" : "no-rule",
+    "SA-4(10)" : "no-rule",
+    "SA-4(7)" : "no-rule",
+    "SA-4(9)" : "no-rule",
+    "SA-5" : "no-rule",
+    "SA-8" : "no-rule",
+    "SA-9" : "no-rule",
+    "SA-9(1)" : "no-rule",
+    "SA-9(2)" : "no-rule",
+    "SA-9(8)" : "no-rule",
+    "SC-1" : "policy-and-procedures",
+    "SC-18" : "no-rule",
+    "SC-18(1)" : "no-rule",
+    "SC-18(2)" : "no-rule",
+    "SC-18(3)" : "no-rule",
+    "SC-18(4)" : "no-rule",
+    "SC-20" : "no-rule",
+    "SC-22" : "no-rule",
+    "SC-23" : "no-rule",
+    "SC-23(1)" : "no-rule",
+    "SC-23(3)" : "no-rule",
+    "SC-23(5)" : "no-rule",
+    "SC-38" : "no-rule",
+    "SC-45" : "no-rule",
+    "SC-47" : "no-rule",
+    "SC-5(1)" : "no-rule",
+    "SC-7(11)" : "no-rule",
+    "SC-7(13)" : "no-rule",
+    "SC-7(14)" : "no-rule",
+    "SC-7(25)" : "no-rule",
+    "SC-7(28)" : "no-rule",
+    "SC-7(3)" : "no-rule",
+    "SC-7(4)" : "no-rule",
+    "SC-7(7)" : "no-rule",
+    "SC-7(8)" : "no-rule",
+    "SC-7(9)" : "no-rule",
+    "SI-1" : "policy-and-procedures",
+    "SI-10(6)" : "no-rule",
+    "SI-12" : "no-rule",
+    "SI-12(3)" : "no-rule",
+    "SI-2(3)" : "no-rule",
+    "SI-2(4)" : "no-rule",
+    "SI-3(10)" : "no-rule",
+    "SI-4" : "no-rule",
+    "SI-4(1)" : "no-rule",
+    "SI-4(11)" : "no-rule",
+    "SI-4(12)" : "no-rule",
+    "SI-4(14)" : "no-rule",
+    "SI-4(15)" : "no-rule",
+    "SI-4(16)" : "no-rule",
+    "SI-4(19)" : "no-rule",
+    "SI-4(20)" : "no-rule",
+    "SI-4(22)" : "no-rule",
+    "SI-4(23)" : "no-rule",
+    "SI-4(24)" : "no-rule",
+    "SI-4(4)" : "no-rule",
+    "SI-4(5)" : "no-rule",
+    "SI-5" : "no-rule",
+    "SI-7(10)" : "no-rule",
+    "SI-7(9)" : "no-rule",
+    "SR-1" : "policy-and-procedures",
+    "SR-10" : "no-rule",
+    "SR-11" : "no-rule",
+    "SR-11(1)" : "no-rule",
+    "SR-11(2)" : "no-rule",
+    "SR-12" : "no-rule",
+    "SR-2" : "no-rule",
+    "SR-2(1)" : "no-rule",
+    "SR-3" : "no-rule",
+    "SR-3(3)" : "no-rule",
+    "SR-4" : "no-rule",
+    "SR-5" : "no-rule",
+    "SR-6" : "no-rule",
+    "SR-8" : "no-rule"
+  }
+}

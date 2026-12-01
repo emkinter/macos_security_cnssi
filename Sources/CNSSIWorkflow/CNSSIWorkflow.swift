@@ -1,60 +1,106 @@
 import Foundation
+import CKData
 import ComplianceKitCore
 
-/// CNSSI policy is owned by this consumer; generic parsing and generation live in ComplianceKit.
-public actor CNSSIWorkflow {
+/// Plans CNSSI-1253 baselines for any set of targets and impact profiles.
+///
+/// CNSSI policy lives here: which mapping inputs a profile uses, how codes are derived,
+/// and which rule variants need curation. Resolution, matching, validation and provenance
+/// are delegated to ComplianceKit's `BaselineWorkflow`.
+public struct CNSSIWorkflow {
     public init() {}
 
-    public func plan(repositoryURL: URL, dataDirectory: URL, targetVersion: MacOSVersion,
-                     profile: ImpactProfile, exclusions: [String: String] = [:]) async throws -> CNSSIPlan {
-        let sources: [BaselineGenerationRequest.MappingSource] = [
-            .init(id: "confidentiality", url: dataDirectory.appendingPathComponent("cnssi-1253_confidentiality_\(profile.confidentiality.rawValue).csv")),
-            .init(id: "integrity", url: dataDirectory.appendingPathComponent("cnssi-1253_integrity_\(profile.integrity.rawValue).csv")),
-            .init(id: "availability", url: dataDirectory.appendingPathComponent("cnssi-1253_availability_\(profile.availability.rawValue).csv"))
-        ]
-        let tag = "cnssi-1253_" + profile.name
-        let plan = try await BaselineWorkflow().plan(BaselineGenerationRequest(
-            repositoryURL: repositoryURL, targetVersion: targetVersion,
-            baselineID: "\(tag)_macos_\(targetVersion.major).\(targetVersion.minor)", baselineTag: tag,
-            framework: "cnssi-1253", title: "CNSSI-1253 \(profile.name) — macOS \(targetVersion.major).\(targetVersion.minor)",
-            description: "Confidentiality: \(profile.confidentiality.rawValue); integrity: \(profile.integrity.rawValue); availability: \(profile.availability.rawValue). Generated from recorded CNSSI mappings; unmapped controls require separate assessment.",
-            mappingSources: sources, exclusions: exclusions))
-        return CNSSIPlan(generation: plan, conflictingVariants: Self.conflicts(plan.baseline.rules))
+    public func plan(_ request: CNSSIPlanRequest) async throws -> CNSSIPlan {
+        guard !request.targets.isEmpty, !request.profiles.isEmpty else {
+            throw CNSSIError.invalidRequest("Choose at least one target and one impact profile")
+        }
+        try request.curation.validate()
+        let table = try CNSSIMappingTable.load(directory: request.dataDirectory)
+        let library = try await RuleLibraryWorkflow().load(repositoryURL: request.repositoryURL, targets: request.targets,
+                                                           customDirectory: request.customDirectory)
+        let candidates = Dictionary(grouping: library.rules, by: \.target).mapValues { Set($0.map(\.id)) }
+        let scratch = FileManager.default.temporaryDirectory.appendingPathComponent("cnssi-\(UUID().uuidString)")
+        var baselines: [CNSSIBaselinePlan] = []
+        do {
+            for target in request.targets {
+                guard let version = MacOSVersion.from(versionString: target.version) else {
+                    throw CNSSIError.invalidRequest("Invalid target version \(target.version)")
+                }
+                for profile in request.profiles {
+                    let inputs = try CNSSIMappingInputs.prepare(table: table, dataDirectory: request.dataDirectory,
+                                                                profile: profile, scratch: scratch)
+                    let exclusions = request.curation.exclusions(for: profile, candidates: candidates[target] ?? [])
+                    let generation = try await BaselineWorkflow().plan(BaselineGenerationRequest(
+                        repositoryURL: request.repositoryURL, targetVersion: version,
+                        baselineID: Self.baselineID(profile: profile, target: target), baselineTag: profile.tag,
+                        framework: "cnssi-1253", title: Self.title(profile: profile, target: target),
+                        description: Self.description(profile: profile, target: target),
+                        mappingSources: inputs.sources, exclusions: exclusions,
+                        targetPlatform: target.platform, customDirectory: request.customDirectory))
+                    let values = request.curation.organizationDefinedValues(for: profile)
+                        .filter { generation.baseline.rules.contains($0.key) }
+                    baselines.append(CNSSIBaselinePlan(target: target, profile: profile, generation: generation,
+                        conflicts: await Self.conflicts(in: generation.baseline), organizationDefinedValues: values))
+                }
+            }
+        } catch {
+            try? FileManager.default.removeItem(at: scratch)
+            throw error
+        }
+        return CNSSIPlan(repositoryURL: request.repositoryURL, dataDirectory: request.dataDirectory,
+                         mappingDigest: table.digest, curation: request.curation, baselines: baselines, scratchDirectory: scratch)
     }
 
-    private static func conflicts(_ ids: [String]) -> [[String]] {
-        let groups = Dictionary(grouping: ids) { id in
-            id.replacingOccurrences(of: "(^|_)(high|moderate|low)(?=_|$)", with: "_", options: .regularExpression)
-        }
-        return groups.values.filter { $0.count > 1 }.map { $0.sorted() }.sorted { $0[0] < $1[0] }
+    // MARK: Naming
+
+    public static func baselineID(profile: ImpactProfile, target: RuleTarget) -> String {
+        "\(profile.tag)_\(target.platform.metadataKey)_\(target.version)"
+    }
+
+    /// Matches the upstream mSCP title style, such as `macOS 27.0: Security Configuration - cnssi-1253_high`.
+    public static func title(profile: ImpactProfile, target: RuleTarget) -> String {
+        "\(target.platform.rawValue) \(target.version): Security Configuration - \(profile.tag)"
+    }
+
+    public static func description(profile: ImpactProfile, target: RuleTarget) -> String {
+        """
+        This guide describes the actions to take when securing a \(target.platform.rawValue) \(target.version) system against the \(profile.tag) security benchmark.
+
+        Information System Security Officers and benchmark creators can use this catalog of settings in order to assist them in security benchmark creation. This list is a catalog, not a checklist or benchmark, and satisfaction of every item is not likely to be possible or sensible in many operational scenarios.
+        """
+    }
+
+    /// The default bundle folder, such as `builds/macos_27.0_cnssi-1253`.
+    public static func buildFolderName(for target: RuleTarget) -> String {
+        "\(target.platform.metadataKey)_\(target.version)_cnssi-1253"
+    }
+
+    /// Groups of selected rules that are variants of one setting, such as `…_high` and `…_moderate`.
+    static func conflicts(in baseline: Baseline) async -> [[String]] {
+        let options = DuplicateDetector.DetectionOptions(detectSuffixVariants: true, detectLevelVariants: false,
+                                                         detectVersionVariants: false)
+        let report = await DuplicateDetector().detectDuplicates(in: [baseline], options: options)
+        let selected = Set(baseline.rules)
+        return report.duplicateSets.map { $0.allIds.filter(selected.contains).sorted() }
+            .filter { $0.count > 1 }.sorted { $0[0] < $1[0] }
     }
 }
 
-public enum ImpactLevel: String, Codable, Sendable, CaseIterable { case low, moderate, high }
+public nonisolated struct CNSSIPlanRequest: Sendable {
+    public var repositoryURL: URL
+    public var dataDirectory: URL
+    public var targets: [RuleTarget]
+    public var profiles: [ImpactProfile]
+    public var curation: CNSSICuration
+    public var customDirectory: URL?
 
-public struct ImpactProfile: Sendable {
-    public var confidentiality: ImpactLevel
-    public var integrity: ImpactLevel
-    public var availability: ImpactLevel
-    public init(confidentiality: ImpactLevel, integrity: ImpactLevel, availability: ImpactLevel) {
-        self.confidentiality = confidentiality; self.integrity = integrity; self.availability = availability
-    }
-    public static func uniform(_ level: ImpactLevel) -> ImpactProfile {
-        ImpactProfile(confidentiality: level, integrity: level, availability: level)
-    }
-    public var name: String {
-        if confidentiality == integrity, integrity == availability { return confidentiality.rawValue }
-        return "c-\(confidentiality.rawValue)_i-\(integrity.rawValue)_a-\(availability.rawValue)"
-    }
-}
-
-public struct CNSSIPlan: Sendable {
-    public var generation: BaselineGenerationPlan
-    public var conflictingVariants: [[String]]
-    public func write(to destination: URL) throws {
-        guard conflictingVariants.isEmpty else {
-            throw BaselineWorkflowError.invalidRequest("Curate conflicting rule variants before writing: " + conflictingVariants.map { $0.joined(separator: ", ") }.joined(separator: "; "))
-        }
-        try generation.write(to: destination)
+    public init(repositoryURL: URL, dataDirectory: URL, targets: [RuleTarget], profiles: [ImpactProfile],
+                curation: CNSSICuration = .empty, customDirectory: URL? = nil) {
+        self.repositoryURL = repositoryURL
+        self.dataDirectory = dataDirectory
+        self.targets = targets
+        self.profiles = profiles
+        self.curation = curation
+        self.customDirectory = customDirectory
     }
 }

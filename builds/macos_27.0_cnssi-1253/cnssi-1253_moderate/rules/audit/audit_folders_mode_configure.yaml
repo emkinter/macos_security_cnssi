@@ -1,0 +1,8 @@
+references:
+  custom:
+    cnssi-1253:
+    - AM
+    - CM
+    - IM
+tags:
+- cnssi-1253_moderate

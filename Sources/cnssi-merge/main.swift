@@ -1,8 +1,8 @@
 import Foundation
-import CNSSIWorkflow
+import CNSSICommands
 
 do {
-    try await CNSSICommandLine.merge(Array(CommandLine.arguments.dropFirst()))
+    try await LegacyCommandLine.merge(Array(CommandLine.arguments.dropFirst()))
 } catch {
     FileHandle.standardError.write(Data("Error: \(error.localizedDescription)\n".utf8))
     exit(1)

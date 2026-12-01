@@ -1,0 +1,9387 @@
+{
+  "applicableRuleCount" : 63,
+  "controls" : [
+    {
+      "control" : "AC-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-11",
+      "matchedRuleIDs" : [
+        "pwpolicy_max_grace_period_enforce",
+        "pwpolicy_max_inactivity_enforce"
+      ],
+      "selectedRuleIDs" : [
+        "pwpolicy_max_grace_period_enforce",
+        "pwpolicy_max_inactivity_enforce"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-11(1)",
+      "matchedRuleIDs" : [
+        "os_show_notification_center_lock_screen_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_show_notification_center_lock_screen_disable"
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "AC-12",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-12(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-12(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-14",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-16",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-16(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-16(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-17",
+      "matchedRuleIDs" : [
+        "os_install_vpn_configuration_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_install_vpn_configuration_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-17(1)",
+      "matchedRuleIDs" : [
+        "os_install_vpn_configuration_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_install_vpn_configuration_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-17(10)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-17(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-17(3)",
+      "matchedRuleIDs" : [
+        "os_install_vpn_configuration_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_install_vpn_configuration_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-17(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-17(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "AC-17(9)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-18",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-18(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-18(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-18(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-18(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-19",
+      "matchedRuleIDs" : [
+        "os_allow_enterprise_trust_disabled"
+      ],
+      "selectedRuleIDs" : [
+        "os_allow_enterprise_trust_disabled"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-19(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(11)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(12)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(13)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-2(9)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-20",
+      "matchedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_account_modification_disable",
+        "os_airdrop_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_chat_disable",
+        "os_diagnostics_reports_disable",
+        "os_handoff_disable",
+        "os_image_playground_disable",
+        "os_mail_maildrop_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_on_device_dictation_enforce",
+        "os_personalized_advertising_disable",
+        "os_safari_reader_summary_disable",
+        "os_writing_tools_disable",
+        "system_settings_external_intelligence_disable",
+        "system_settings_external_intelligence_sign_in_disable",
+        "system_settings_siri_ai_disable",
+        "system_settings_siri_disable"
+      ],
+      "selectedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_account_modification_disable",
+        "os_airdrop_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_chat_disable",
+        "os_diagnostics_reports_disable",
+        "os_handoff_disable",
+        "os_image_playground_disable",
+        "os_mail_maildrop_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_on_device_dictation_enforce",
+        "os_personalized_advertising_disable",
+        "os_safari_reader_summary_disable",
+        "os_writing_tools_disable",
+        "system_settings_external_intelligence_disable",
+        "system_settings_external_intelligence_sign_in_disable",
+        "system_settings_siri_ai_disable",
+        "system_settings_siri_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-20(1)",
+      "matchedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_account_modification_disable",
+        "os_image_playground_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_safari_reader_summary_disable",
+        "os_writing_tools_disable"
+      ],
+      "selectedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_account_modification_disable",
+        "os_image_playground_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_safari_reader_summary_disable",
+        "os_writing_tools_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-20(2)",
+      "matchedRuleIDs" : [
+        "os_files_network_drive_access_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_files_network_drive_access_disable"
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "AC-20(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-21",
+      "matchedRuleIDs" : [
+        "os_mail_move_messages_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_mail_move_messages_disable"
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "AC-22",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "AC-23",
+      "matchedRuleIDs" : [
+        "os_require_managed_pasteboard_enforce"
+      ],
+      "selectedRuleIDs" : [
+        "os_require_managed_pasteboard_enforce"
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "AC-3",
+      "matchedRuleIDs" : [
+        "os_airdrop_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable",
+        "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_unmanaged_sources_managed_destinations_disable",
+        "os_authentication_password_autofill_enable",
+        "os_handoff_disable",
+        "os_mail_maildrop_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_airdrop_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable",
+        "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_unmanaged_sources_managed_destinations_disable",
+        "os_authentication_password_autofill_enable",
+        "os_handoff_disable",
+        "os_mail_maildrop_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-3(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-4(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-6(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-6(10)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-6(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-6(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-6(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-6(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-6(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-6(9)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-7",
+      "matchedRuleIDs" : [
+        "pwpolicy_account_lockout_enforce"
+      ],
+      "selectedRuleIDs" : [
+        "pwpolicy_account_lockout_enforce"
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AC-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-2(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-2(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-2(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-2(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-2(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-3(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AT-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-11",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "AU-11(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "AU-12",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-12(1)",
+      "matchedRuleIDs" : [
+        "os_force_date_and_time_enable"
+      ],
+      "selectedRuleIDs" : [
+        "os_force_date_and_time_enable"
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-12(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-14",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-14(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-14(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "AU-16",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-16(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-16(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "AU-4(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "AU-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "AU-5(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "AU-5(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "AU-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-6(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-6(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-6(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-6(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-6(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-7(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-9(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-9(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-9(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-9(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "AU-9(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-2(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-2(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-3(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-7(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-7(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-7(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-7(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-7(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-8(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-8(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CA-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-10(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-11",
+      "matchedRuleIDs" : [
+        "os_allow_enterprise_trust_disabled"
+      ],
+      "selectedRuleIDs" : [
+        "os_allow_enterprise_trust_disabled"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-11(2)",
+      "matchedRuleIDs" : [
+        "os_user_ui_app_installation_prohibit"
+      ],
+      "selectedRuleIDs" : [
+        "os_user_ui_app_installation_prohibit"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-12",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-12(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-14",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-2(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-2(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-2(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-3(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-3(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-3(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-3(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-3(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-3(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-4(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-4(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-5",
+      "matchedRuleIDs" : [
+        "os_install_configuration_profile_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_install_configuration_profile_disable"
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-5(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-5(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-5(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-6",
+      "matchedRuleIDs" : [
+        "os_default_browser_modification_disable",
+        "os_erase_contents_and_settings_disable",
+        "os_install_configuration_profile_disable",
+        "os_show_notification_center_lock_screen_disable",
+        "system_settings_external_intelligence_sign_in_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_default_browser_modification_disable",
+        "os_erase_contents_and_settings_disable",
+        "os_install_configuration_profile_disable",
+        "os_show_notification_center_lock_screen_disable",
+        "system_settings_external_intelligence_sign_in_disable"
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-6(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-6(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-7",
+      "matchedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_account_modification_disable",
+        "os_airdrop_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_bluetooth_modification_disable",
+        "os_chat_disable",
+        "os_default_browser_modification_disable",
+        "os_erase_contents_and_settings_disable",
+        "os_genmoji_disable",
+        "os_handoff_disable",
+        "os_image_playground_disable",
+        "os_image_wand_disable",
+        "os_install_configuration_profile_disable",
+        "os_mail_maildrop_disable",
+        "os_mail_move_messages_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_on_device_dictation_enforce",
+        "os_personalized_advertising_disable",
+        "os_safari_password_autofill_disable",
+        "os_safari_reader_summary_disable",
+        "os_screenshots_disable",
+        "os_show_notification_center_lock_screen_disable",
+        "os_writing_tools_disable",
+        "system_settings_external_intelligence_disable",
+        "system_settings_external_intelligence_sign_in_disable",
+        "system_settings_siri_ai_disable",
+        "system_settings_siri_disable"
+      ],
+      "selectedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_account_modification_disable",
+        "os_airdrop_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_bluetooth_modification_disable",
+        "os_chat_disable",
+        "os_default_browser_modification_disable",
+        "os_erase_contents_and_settings_disable",
+        "os_genmoji_disable",
+        "os_handoff_disable",
+        "os_image_playground_disable",
+        "os_image_wand_disable",
+        "os_install_configuration_profile_disable",
+        "os_mail_maildrop_disable",
+        "os_mail_move_messages_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_on_device_dictation_enforce",
+        "os_personalized_advertising_disable",
+        "os_safari_password_autofill_disable",
+        "os_safari_reader_summary_disable",
+        "os_screenshots_disable",
+        "os_show_notification_center_lock_screen_disable",
+        "os_writing_tools_disable",
+        "system_settings_external_intelligence_disable",
+        "system_settings_external_intelligence_sign_in_disable",
+        "system_settings_siri_ai_disable",
+        "system_settings_siri_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-7(1)",
+      "matchedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_account_modification_disable",
+        "os_airdrop_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_bluetooth_modification_disable",
+        "os_chat_disable",
+        "os_default_browser_modification_disable",
+        "os_erase_contents_and_settings_disable",
+        "os_genmoji_disable",
+        "os_handoff_disable",
+        "os_image_playground_disable",
+        "os_image_wand_disable",
+        "os_install_configuration_profile_disable",
+        "os_mail_maildrop_disable",
+        "os_mail_move_messages_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_on_device_dictation_enforce",
+        "os_personalized_advertising_disable",
+        "os_safari_password_autofill_disable",
+        "os_safari_reader_summary_disable",
+        "os_screenshots_disable",
+        "os_writing_tools_disable",
+        "system_settings_external_intelligence_disable",
+        "system_settings_external_intelligence_sign_in_disable",
+        "system_settings_siri_ai_disable",
+        "system_settings_siri_disable"
+      ],
+      "selectedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_account_modification_disable",
+        "os_airdrop_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_bluetooth_modification_disable",
+        "os_chat_disable",
+        "os_default_browser_modification_disable",
+        "os_erase_contents_and_settings_disable",
+        "os_genmoji_disable",
+        "os_handoff_disable",
+        "os_image_playground_disable",
+        "os_image_wand_disable",
+        "os_install_configuration_profile_disable",
+        "os_mail_maildrop_disable",
+        "os_mail_move_messages_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_on_device_dictation_enforce",
+        "os_personalized_advertising_disable",
+        "os_safari_password_autofill_disable",
+        "os_safari_reader_summary_disable",
+        "os_screenshots_disable",
+        "os_writing_tools_disable",
+        "system_settings_external_intelligence_disable",
+        "system_settings_external_intelligence_sign_in_disable",
+        "system_settings_siri_ai_disable",
+        "system_settings_siri_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-7(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-7(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-7(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-7(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-7(9)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-8(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-8(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-8(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-8(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CM-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CP-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CP-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-10(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-10(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-10(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-2(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-2(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-2(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-2(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-2(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-4(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-4(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-6(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-6(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-6(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-7(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-7(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-7(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-7(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-8(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-8(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-8(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-8(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-8(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CP-9(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "CP-9(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-9(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-9(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "CP-9(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-11",
+      "matchedRuleIDs" : [
+        "os_authentication_password_autofill_enable",
+        "os_safari_password_autofill_disable",
+        "pwpolicy_max_grace_period_enforce",
+        "pwpolicy_max_inactivity_enforce"
+      ],
+      "selectedRuleIDs" : [
+        "os_authentication_password_autofill_enable",
+        "os_safari_password_autofill_disable",
+        "pwpolicy_max_grace_period_enforce",
+        "pwpolicy_max_inactivity_enforce"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-12",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-12(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-12(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-12(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-12(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-2(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-2(12)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-2(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-2(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-2(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-2(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-4(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-4(9)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-5",
+      "matchedRuleIDs" : [
+        "os_password_sharing_disable",
+        "os_safari_password_autofill_disable",
+        "system_settings_biometric_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_password_sharing_disable",
+        "os_safari_password_autofill_disable",
+        "system_settings_biometric_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-5(1)",
+      "matchedRuleIDs" : [
+        "pwpolicy_history_enforce",
+        "pwpolicy_minimum_length_enforce",
+        "pwpolicy_simple_sequence_disable"
+      ],
+      "selectedRuleIDs" : [
+        "pwpolicy_history_enforce",
+        "pwpolicy_minimum_length_enforce",
+        "pwpolicy_simple_sequence_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-5(13)",
+      "matchedRuleIDs" : [
+        "os_safari_password_autofill_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_safari_password_autofill_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-5(14)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-5(16)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-5(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-5(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-5(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "IA-5(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "IA-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-8(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-8(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-8(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IA-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-2(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-2(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-3(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(10)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(11)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(12)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(13)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(14)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-4(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-5(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-6(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-6(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-6(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-7(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-7(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "IR-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "IR-9(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "IR-9(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "IR-9(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "MA-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-2(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-3(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-3(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "MA-3(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-3(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-3(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-4(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-4(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-4(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-4(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-4(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-5(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MA-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "MA-6(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "MP-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MP-2",
+      "matchedRuleIDs" : [
+        "os_airdrop_unmanaged_destination_enable",
+        "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable",
+        "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_unmanaged_sources_managed_destinations_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_airdrop_unmanaged_destination_enable",
+        "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable",
+        "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_unmanaged_sources_managed_destinations_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "MP-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "MP-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "MP-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "MP-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "MP-6(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "MP-6(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "MP-6(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "MP-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-11",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-11(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-12",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-13",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-13(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-13(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-13(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-14",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-15",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-15(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-16",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-17",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-18",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-22",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "PE-23",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PE-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "PE-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-6(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-6(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-8(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PE-8(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "PE-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "PL-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PL-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PL-11",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PL-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PL-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PL-4(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "PL-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PL-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PL-8(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PL-8(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PL-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-3(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "PS-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-4(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "PS-4(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-6(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "PS-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "PS-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-3(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-3(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-5(10)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-5(11)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-5(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-5(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-5(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "RA-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-10(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-10(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-10(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-11",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-11(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-11(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-15",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-15(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-15(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-16",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-17",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-21",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-22",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-3(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "SA-3(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "SA-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-4(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-4(10)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-4(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-4(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-4(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-4(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-4(9)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(10)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(11)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(12)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(13)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(14)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(15)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(16)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(17)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(18)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(19)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(20)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(21)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(22)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(23)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(24)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(25)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(26)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(27)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(28)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(29)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(30)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(31)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(32)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-8(9)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-9(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-9(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-9(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SA-9(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-12",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-12(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "SC-13",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-15",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "SC-16",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-16(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-16(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-16(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-17",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-18",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-18(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-18(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-18(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-18(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-20",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-21",
+      "matchedRuleIDs" : [
+        "os_secure_name_resolution"
+      ],
+      "selectedRuleIDs" : [
+        "os_secure_name_resolution"
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-22",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-23",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-23(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-23(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-23(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-24",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-28",
+      "matchedRuleIDs" : [
+        "pwpolicy_force_pin_enable"
+      ],
+      "selectedRuleIDs" : [
+        "pwpolicy_force_pin_enable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-28(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-28(3)",
+      "matchedRuleIDs" : [
+        "os_secure_enclave"
+      ],
+      "selectedRuleIDs" : [
+        "os_secure_enclave"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-38",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-39",
+      "matchedRuleIDs" : [
+        "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable",
+        "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_unmanaged_sources_managed_destinations_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable",
+        "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_unmanaged_sources_managed_destinations_disable"
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-4",
+      "matchedRuleIDs" : [
+        "icloud_backup_disabled",
+        "os_mail_move_messages_disable"
+      ],
+      "selectedRuleIDs" : [
+        "icloud_backup_disabled",
+        "os_mail_move_messages_disable"
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "SC-41",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "SC-45",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-45(1)",
+      "matchedRuleIDs" : [
+        "os_force_date_and_time_enable"
+      ],
+      "selectedRuleIDs" : [
+        "os_force_date_and_time_enable"
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-47",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "SC-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "SC-5(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "SC-5(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "SC-5(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability"
+      ]
+    },
+    {
+      "control" : "SC-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(10)",
+      "matchedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable",
+        "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_unmanaged_sources_managed_destinations_disable",
+        "os_bluetooth_modification_disable",
+        "os_diagnostics_reports_disable",
+        "os_image_playground_disable",
+        "os_mail_maildrop_disable",
+        "os_mail_move_messages_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_on_device_dictation_enforce",
+        "os_require_managed_pasteboard_enforce",
+        "os_safari_reader_summary_disable",
+        "os_screenshots_disable",
+        "os_writing_tools_disable",
+        "system_settings_siri_ai_disable",
+        "system_settings_siri_disable"
+      ],
+      "selectedRuleIDs" : [
+        "icloud_backup_disabled",
+        "icloud_drive_disable",
+        "icloud_keychain_disable",
+        "icloud_managed_apps_store_data_disabled",
+        "icloud_photos_disable",
+        "icloud_private_relay_disable",
+        "os_airdrop_unmanaged_destination_enable",
+        "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable",
+        "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_managed_sources_unmanaged_destinations_disable",
+        "os_allow_documents_unmanaged_sources_managed_destinations_disable",
+        "os_bluetooth_modification_disable",
+        "os_diagnostics_reports_disable",
+        "os_image_playground_disable",
+        "os_mail_maildrop_disable",
+        "os_mail_move_messages_disable",
+        "os_mail_smart_reply_disable",
+        "os_mail_summary_disable",
+        "os_on_device_dictation_enforce",
+        "os_require_managed_pasteboard_enforce",
+        "os_safari_reader_summary_disable",
+        "os_screenshots_disable",
+        "os_writing_tools_disable",
+        "system_settings_siri_ai_disable",
+        "system_settings_siri_disable"
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "SC-7(11)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(12)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(13)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(14)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(15)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(18)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(21)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(25)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "SC-7(28)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "SC-7(29)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality"
+      ]
+    },
+    {
+      "control" : "SC-7(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-7(9)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-8(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SC-8(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-10(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-10(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-10(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-11",
+      "matchedRuleIDs" : [
+        "os_diagnostics_reports_disable"
+      ],
+      "selectedRuleIDs" : [
+        "os_diagnostics_reports_disable"
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-12",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-12(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-15",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-16",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-2(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-2(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-2(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-2(6)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-21",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-3(10)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(10)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(11)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(12)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(14)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(15)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(16)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(19)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(20)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(22)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(23)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(24)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(25)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(4)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-4(5)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-5(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-6(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7(10)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7(15)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7(17)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7(5)",
+      "matchedRuleIDs" : [
+        "os_allow_enterprise_trust_disabled"
+      ],
+      "selectedRuleIDs" : [
+        "os_allow_enterprise_trust_disabled"
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7(7)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7(8)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-7(9)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SI-8(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-1",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-10",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-11",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-11(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-11(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-12",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-2",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-2(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-3",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-3(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-3(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-3(3)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-4",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-5",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-5(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-5(2)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-6",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-6(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-7",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-8",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-9",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    },
+    {
+      "control" : "SR-9(1)",
+      "matchedRuleIDs" : [
+
+      ],
+      "selectedRuleIDs" : [
+
+      ],
+      "sources" : [
+        "availability",
+        "confidentiality",
+        "integrity"
+      ]
+    }
+  ],
+  "controlsWithoutSelectedRules" : [
+    "AC-1",
+    "AC-10",
+    "AC-12",
+    "AC-12(1)",
+    "AC-12(2)",
+    "AC-14",
+    "AC-16",
+    "AC-16(6)",
+    "AC-16(7)",
+    "AC-17(10)",
+    "AC-17(2)",
+    "AC-17(4)",
+    "AC-17(6)",
+    "AC-17(9)",
+    "AC-18",
+    "AC-18(1)",
+    "AC-18(3)",
+    "AC-18(4)",
+    "AC-18(5)",
+    "AC-19(5)",
+    "AC-2",
+    "AC-2(1)",
+    "AC-2(11)",
+    "AC-2(12)",
+    "AC-2(13)",
+    "AC-2(2)",
+    "AC-2(3)",
+    "AC-2(4)",
+    "AC-2(5)",
+    "AC-2(7)",
+    "AC-2(9)",
+    "AC-20(3)",
+    "AC-22",
+    "AC-3(4)",
+    "AC-4",
+    "AC-4(4)",
+    "AC-5",
+    "AC-6",
+    "AC-6(1)",
+    "AC-6(10)",
+    "AC-6(2)",
+    "AC-6(3)",
+    "AC-6(5)",
+    "AC-6(7)",
+    "AC-6(8)",
+    "AC-6(9)",
+    "AC-8",
+    "AT-1",
+    "AT-2",
+    "AT-2(2)",
+    "AT-2(3)",
+    "AT-2(4)",
+    "AT-2(5)",
+    "AT-2(6)",
+    "AT-3",
+    "AT-3(1)",
+    "AT-3(2)",
+    "AT-4",
+    "AT-6",
+    "AU-1",
+    "AU-10",
+    "AU-11",
+    "AU-11(1)",
+    "AU-12",
+    "AU-12(3)",
+    "AU-14",
+    "AU-14(1)",
+    "AU-14(3)",
+    "AU-16",
+    "AU-16(1)",
+    "AU-16(2)",
+    "AU-2",
+    "AU-3",
+    "AU-3(1)",
+    "AU-4",
+    "AU-4(1)",
+    "AU-5",
+    "AU-5(1)",
+    "AU-5(2)",
+    "AU-6",
+    "AU-6(1)",
+    "AU-6(3)",
+    "AU-6(4)",
+    "AU-6(5)",
+    "AU-6(6)",
+    "AU-7",
+    "AU-7(1)",
+    "AU-8",
+    "AU-9",
+    "AU-9(2)",
+    "AU-9(3)",
+    "AU-9(4)",
+    "AU-9(5)",
+    "AU-9(6)",
+    "CA-1",
+    "CA-2",
+    "CA-2(1)",
+    "CA-2(2)",
+    "CA-3",
+    "CA-3(6)",
+    "CA-5",
+    "CA-6",
+    "CA-7",
+    "CA-7(1)",
+    "CA-7(3)",
+    "CA-7(4)",
+    "CA-7(5)",
+    "CA-7(6)",
+    "CA-8",
+    "CA-8(1)",
+    "CA-8(3)",
+    "CA-9",
+    "CM-1",
+    "CM-10",
+    "CM-10(1)",
+    "CM-12",
+    "CM-12(1)",
+    "CM-14",
+    "CM-2",
+    "CM-2(2)",
+    "CM-2(3)",
+    "CM-2(7)",
+    "CM-3",
+    "CM-3(1)",
+    "CM-3(2)",
+    "CM-3(4)",
+    "CM-3(5)",
+    "CM-3(6)",
+    "CM-3(7)",
+    "CM-3(8)",
+    "CM-4",
+    "CM-4(1)",
+    "CM-4(2)",
+    "CM-5(1)",
+    "CM-5(5)",
+    "CM-5(6)",
+    "CM-6(1)",
+    "CM-6(2)",
+    "CM-7(2)",
+    "CM-7(3)",
+    "CM-7(5)",
+    "CM-7(8)",
+    "CM-7(9)",
+    "CM-8",
+    "CM-8(1)",
+    "CM-8(2)",
+    "CM-8(3)",
+    "CM-8(4)",
+    "CM-9",
+    "CP-1",
+    "CP-10",
+    "CP-10(2)",
+    "CP-10(4)",
+    "CP-10(6)",
+    "CP-2",
+    "CP-2(1)",
+    "CP-2(2)",
+    "CP-2(3)",
+    "CP-2(5)",
+    "CP-2(8)",
+    "CP-3",
+    "CP-3(1)",
+    "CP-4",
+    "CP-4(1)",
+    "CP-4(2)",
+    "CP-6",
+    "CP-6(1)",
+    "CP-6(2)",
+    "CP-6(3)",
+    "CP-7",
+    "CP-7(1)",
+    "CP-7(2)",
+    "CP-7(3)",
+    "CP-7(4)",
+    "CP-8",
+    "CP-8(1)",
+    "CP-8(2)",
+    "CP-8(3)",
+    "CP-8(4)",
+    "CP-8(5)",
+    "CP-9",
+    "CP-9(1)",
+    "CP-9(2)",
+    "CP-9(3)",
+    "CP-9(5)",
+    "CP-9(8)",
+    "IA-1",
+    "IA-10",
+    "IA-12",
+    "IA-12(1)",
+    "IA-12(2)",
+    "IA-12(3)",
+    "IA-12(4)",
+    "IA-2",
+    "IA-2(1)",
+    "IA-2(12)",
+    "IA-2(2)",
+    "IA-2(5)",
+    "IA-2(6)",
+    "IA-2(8)",
+    "IA-3",
+    "IA-3(1)",
+    "IA-4",
+    "IA-4(4)",
+    "IA-4(9)",
+    "IA-5(14)",
+    "IA-5(16)",
+    "IA-5(2)",
+    "IA-5(6)",
+    "IA-5(7)",
+    "IA-5(8)",
+    "IA-6",
+    "IA-7",
+    "IA-8",
+    "IA-8(1)",
+    "IA-8(2)",
+    "IA-8(4)",
+    "IA-9",
+    "IR-1",
+    "IR-2",
+    "IR-2(1)",
+    "IR-2(2)",
+    "IR-3",
+    "IR-3(2)",
+    "IR-4",
+    "IR-4(1)",
+    "IR-4(10)",
+    "IR-4(11)",
+    "IR-4(12)",
+    "IR-4(13)",
+    "IR-4(14)",
+    "IR-4(3)",
+    "IR-4(4)",
+    "IR-4(6)",
+    "IR-4(7)",
+    "IR-4(8)",
+    "IR-5",
+    "IR-5(1)",
+    "IR-6",
+    "IR-6(1)",
+    "IR-6(2)",
+    "IR-6(3)",
+    "IR-7",
+    "IR-7(1)",
+    "IR-7(2)",
+    "IR-8",
+    "IR-9",
+    "IR-9(2)",
+    "IR-9(3)",
+    "IR-9(4)",
+    "MA-1",
+    "MA-2",
+    "MA-2(2)",
+    "MA-3",
+    "MA-3(1)",
+    "MA-3(2)",
+    "MA-3(3)",
+    "MA-3(4)",
+    "MA-3(5)",
+    "MA-3(6)",
+    "MA-4",
+    "MA-4(1)",
+    "MA-4(3)",
+    "MA-4(4)",
+    "MA-4(6)",
+    "MA-4(7)",
+    "MA-5",
+    "MA-5(1)",
+    "MA-6",
+    "MA-6(1)",
+    "MP-1",
+    "MP-3",
+    "MP-4",
+    "MP-5",
+    "MP-6",
+    "MP-6(1)",
+    "MP-6(2)",
+    "MP-6(3)",
+    "MP-7",
+    "PE-1",
+    "PE-10",
+    "PE-11",
+    "PE-11(1)",
+    "PE-12",
+    "PE-13",
+    "PE-13(1)",
+    "PE-13(2)",
+    "PE-13(4)",
+    "PE-14",
+    "PE-15",
+    "PE-15(1)",
+    "PE-16",
+    "PE-17",
+    "PE-18",
+    "PE-2",
+    "PE-22",
+    "PE-23",
+    "PE-3",
+    "PE-3(1)",
+    "PE-4",
+    "PE-5",
+    "PE-6",
+    "PE-6(1)",
+    "PE-6(4)",
+    "PE-8",
+    "PE-8(1)",
+    "PE-8(3)",
+    "PE-9",
+    "PL-1",
+    "PL-10",
+    "PL-11",
+    "PL-2",
+    "PL-4",
+    "PL-4(1)",
+    "PL-7",
+    "PL-8",
+    "PL-8(1)",
+    "PL-8(2)",
+    "PL-9",
+    "PS-1",
+    "PS-2",
+    "PS-3",
+    "PS-3(4)",
+    "PS-4",
+    "PS-4(1)",
+    "PS-4(2)",
+    "PS-5",
+    "PS-6",
+    "PS-6(3)",
+    "PS-7",
+    "PS-8",
+    "PS-9",
+    "RA-1",
+    "RA-10",
+    "RA-2",
+    "RA-3",
+    "RA-3(1)",
+    "RA-3(2)",
+    "RA-3(3)",
+    "RA-5",
+    "RA-5(10)",
+    "RA-5(11)",
+    "RA-5(2)",
+    "RA-5(4)",
+    "RA-5(5)",
+    "RA-7",
+    "RA-9",
+    "SA-1",
+    "SA-10",
+    "SA-10(1)",
+    "SA-10(3)",
+    "SA-10(7)",
+    "SA-11",
+    "SA-11(1)",
+    "SA-11(2)",
+    "SA-15",
+    "SA-15(3)",
+    "SA-15(7)",
+    "SA-16",
+    "SA-17",
+    "SA-2",
+    "SA-21",
+    "SA-22",
+    "SA-3",
+    "SA-3(1)",
+    "SA-3(2)",
+    "SA-3(3)",
+    "SA-4",
+    "SA-4(1)",
+    "SA-4(10)",
+    "SA-4(2)",
+    "SA-4(3)",
+    "SA-4(5)",
+    "SA-4(7)",
+    "SA-4(9)",
+    "SA-5",
+    "SA-8",
+    "SA-8(1)",
+    "SA-8(10)",
+    "SA-8(11)",
+    "SA-8(12)",
+    "SA-8(13)",
+    "SA-8(14)",
+    "SA-8(15)",
+    "SA-8(16)",
+    "SA-8(17)",
+    "SA-8(18)",
+    "SA-8(19)",
+    "SA-8(2)",
+    "SA-8(20)",
+    "SA-8(21)",
+    "SA-8(22)",
+    "SA-8(23)",
+    "SA-8(24)",
+    "SA-8(25)",
+    "SA-8(26)",
+    "SA-8(27)",
+    "SA-8(28)",
+    "SA-8(29)",
+    "SA-8(3)",
+    "SA-8(30)",
+    "SA-8(31)",
+    "SA-8(32)",
+    "SA-8(4)",
+    "SA-8(5)",
+    "SA-8(6)",
+    "SA-8(7)",
+    "SA-8(8)",
+    "SA-8(9)",
+    "SA-9",
+    "SA-9(1)",
+    "SA-9(2)",
+    "SA-9(3)",
+    "SA-9(8)",
+    "SC-1",
+    "SC-10",
+    "SC-12",
+    "SC-12(1)",
+    "SC-13",
+    "SC-15",
+    "SC-16",
+    "SC-16(1)",
+    "SC-16(2)",
+    "SC-16(3)",
+    "SC-17",
+    "SC-18",
+    "SC-18(1)",
+    "SC-18(2)",
+    "SC-18(3)",
+    "SC-18(4)",
+    "SC-2",
+    "SC-20",
+    "SC-22",
+    "SC-23",
+    "SC-23(1)",
+    "SC-23(3)",
+    "SC-23(5)",
+    "SC-24",
+    "SC-28(1)",
+    "SC-3",
+    "SC-38",
+    "SC-41",
+    "SC-45",
+    "SC-47",
+    "SC-5",
+    "SC-5(1)",
+    "SC-5(2)",
+    "SC-5(3)",
+    "SC-7",
+    "SC-7(11)",
+    "SC-7(12)",
+    "SC-7(13)",
+    "SC-7(14)",
+    "SC-7(15)",
+    "SC-7(18)",
+    "SC-7(21)",
+    "SC-7(25)",
+    "SC-7(28)",
+    "SC-7(29)",
+    "SC-7(3)",
+    "SC-7(4)",
+    "SC-7(5)",
+    "SC-7(7)",
+    "SC-7(8)",
+    "SC-7(9)",
+    "SC-8",
+    "SC-8(1)",
+    "SC-8(2)",
+    "SI-1",
+    "SI-10",
+    "SI-10(3)",
+    "SI-10(5)",
+    "SI-10(6)",
+    "SI-12",
+    "SI-12(3)",
+    "SI-15",
+    "SI-16",
+    "SI-2",
+    "SI-2(2)",
+    "SI-2(3)",
+    "SI-2(4)",
+    "SI-2(6)",
+    "SI-21",
+    "SI-3",
+    "SI-3(10)",
+    "SI-4",
+    "SI-4(1)",
+    "SI-4(10)",
+    "SI-4(11)",
+    "SI-4(12)",
+    "SI-4(14)",
+    "SI-4(15)",
+    "SI-4(16)",
+    "SI-4(19)",
+    "SI-4(2)",
+    "SI-4(20)",
+    "SI-4(22)",
+    "SI-4(23)",
+    "SI-4(24)",
+    "SI-4(25)",
+    "SI-4(4)",
+    "SI-4(5)",
+    "SI-5",
+    "SI-5(1)",
+    "SI-6",
+    "SI-6(3)",
+    "SI-7",
+    "SI-7(1)",
+    "SI-7(10)",
+    "SI-7(15)",
+    "SI-7(17)",
+    "SI-7(2)",
+    "SI-7(7)",
+    "SI-7(8)",
+    "SI-7(9)",
+    "SI-8",
+    "SI-8(2)",
+    "SR-1",
+    "SR-10",
+    "SR-11",
+    "SR-11(1)",
+    "SR-11(2)",
+    "SR-12",
+    "SR-2",
+    "SR-2(1)",
+    "SR-3",
+    "SR-3(1)",
+    "SR-3(2)",
+    "SR-3(3)",
+    "SR-4",
+    "SR-5",
+    "SR-5(1)",
+    "SR-5(2)",
+    "SR-6",
+    "SR-6(1)",
+    "SR-7",
+    "SR-8",
+    "SR-9",
+    "SR-9(1)"
+  ],
+  "excludedRuleIDs" : [
+
+  ],
+  "sourceRuleCount" : 471,
+  "unmatchedControlAssessments" : {
+    "AC-1" : "policy-and-procedures",
+    "AC-10" : "no-rule",
+    "AC-12" : "no-rule",
+    "AC-12(1)" : "no-rule",
+    "AC-12(2)" : "no-rule",
+    "AC-14" : "no-rule",
+    "AC-16" : "no-rule",
+    "AC-16(6)" : "no-rule",
+    "AC-16(7)" : "no-rule",
+    "AC-17(10)" : "no-rule",
+    "AC-17(2)" : "no-rule",
+    "AC-17(4)" : "no-rule",
+    "AC-17(6)" : "no-rule",
+    "AC-17(9)" : "no-rule",
+    "AC-18" : "no-rule",
+    "AC-18(1)" : "no-rule",
+    "AC-18(3)" : "no-rule",
+    "AC-18(4)" : "no-rule",
+    "AC-18(5)" : "no-rule",
+    "AC-19(5)" : "no-rule",
+    "AC-2" : "no-rule",
+    "AC-2(1)" : "no-rule",
+    "AC-2(11)" : "no-rule",
+    "AC-2(12)" : "no-rule",
+    "AC-2(13)" : "no-rule",
+    "AC-2(2)" : "no-rule",
+    "AC-2(3)" : "no-rule",
+    "AC-2(4)" : "no-rule",
+    "AC-2(5)" : "no-rule",
+    "AC-2(7)" : "no-rule",
+    "AC-2(9)" : "no-rule",
+    "AC-20(3)" : "no-rule",
+    "AC-22" : "no-rule",
+    "AC-3(4)" : "no-rule",
+    "AC-4" : "no-rule",
+    "AC-4(4)" : "no-rule",
+    "AC-5" : "no-rule",
+    "AC-6" : "no-rule",
+    "AC-6(1)" : "no-rule",
+    "AC-6(10)" : "no-rule",
+    "AC-6(2)" : "no-rule",
+    "AC-6(3)" : "no-rule",
+    "AC-6(5)" : "no-rule",
+    "AC-6(7)" : "no-rule",
+    "AC-6(8)" : "no-rule",
+    "AC-6(9)" : "no-rule",
+    "AC-8" : "no-rule",
+    "AT-1" : "policy-and-procedures",
+    "AT-2" : "no-rule",
+    "AT-2(2)" : "no-rule",
+    "AT-2(3)" : "no-rule",
+    "AT-2(4)" : "no-rule",
+    "AT-2(5)" : "no-rule",
+    "AT-2(6)" : "no-rule",
+    "AT-3" : "no-rule",
+    "AT-3(1)" : "no-rule",
+    "AT-3(2)" : "no-rule",
+    "AT-4" : "no-rule",
+    "AT-6" : "no-rule",
+    "AU-1" : "policy-and-procedures",
+    "AU-10" : "no-rule",
+    "AU-11" : "no-rule",
+    "AU-11(1)" : "no-rule",
+    "AU-12" : "no-rule",
+    "AU-12(3)" : "no-rule",
+    "AU-14" : "no-rule",
+    "AU-14(1)" : "no-rule",
+    "AU-14(3)" : "no-rule",
+    "AU-16" : "no-rule",
+    "AU-16(1)" : "no-rule",
+    "AU-16(2)" : "no-rule",
+    "AU-2" : "no-rule",
+    "AU-3" : "no-rule",
+    "AU-3(1)" : "no-rule",
+    "AU-4" : "no-rule",
+    "AU-4(1)" : "no-rule",
+    "AU-5" : "no-rule",
+    "AU-5(1)" : "no-rule",
+    "AU-5(2)" : "no-rule",
+    "AU-6" : "no-rule",
+    "AU-6(1)" : "no-rule",
+    "AU-6(3)" : "no-rule",
+    "AU-6(4)" : "no-rule",
+    "AU-6(5)" : "no-rule",
+    "AU-6(6)" : "no-rule",
+    "AU-7" : "no-rule",
+    "AU-7(1)" : "no-rule",
+    "AU-8" : "no-rule",
+    "AU-9" : "no-rule",
+    "AU-9(2)" : "no-rule",
+    "AU-9(3)" : "no-rule",
+    "AU-9(4)" : "no-rule",
+    "AU-9(5)" : "no-rule",
+    "AU-9(6)" : "no-rule",
+    "CA-1" : "policy-and-procedures",
+    "CA-2" : "no-rule",
+    "CA-2(1)" : "no-rule",
+    "CA-2(2)" : "no-rule",
+    "CA-3" : "no-rule",
+    "CA-3(6)" : "no-rule",
+    "CA-5" : "no-rule",
+    "CA-6" : "no-rule",
+    "CA-7" : "no-rule",
+    "CA-7(1)" : "no-rule",
+    "CA-7(3)" : "no-rule",
+    "CA-7(4)" : "no-rule",
+    "CA-7(5)" : "no-rule",
+    "CA-7(6)" : "no-rule",
+    "CA-8" : "no-rule",
+    "CA-8(1)" : "no-rule",
+    "CA-8(3)" : "no-rule",
+    "CA-9" : "no-rule",
+    "CM-1" : "policy-and-procedures",
+    "CM-10" : "no-rule",
+    "CM-10(1)" : "no-rule",
+    "CM-12" : "no-rule",
+    "CM-12(1)" : "no-rule",
+    "CM-14" : "no-rule",
+    "CM-2" : "no-rule",
+    "CM-2(2)" : "no-rule",
+    "CM-2(3)" : "no-rule",
+    "CM-2(7)" : "no-rule",
+    "CM-3" : "no-rule",
+    "CM-3(1)" : "no-rule",
+    "CM-3(2)" : "no-rule",
+    "CM-3(4)" : "no-rule",
+    "CM-3(5)" : "no-rule",
+    "CM-3(6)" : "no-rule",
+    "CM-3(7)" : "no-rule",
+    "CM-3(8)" : "no-rule",
+    "CM-4" : "no-rule",
+    "CM-4(1)" : "no-rule",
+    "CM-4(2)" : "no-rule",
+    "CM-5(1)" : "no-rule",
+    "CM-5(5)" : "no-rule",
+    "CM-5(6)" : "no-rule",
+    "CM-6(1)" : "no-rule",
+    "CM-6(2)" : "no-rule",
+    "CM-7(2)" : "no-rule",
+    "CM-7(3)" : "no-rule",
+    "CM-7(5)" : "no-rule",
+    "CM-7(8)" : "no-rule",
+    "CM-7(9)" : "no-rule",
+    "CM-8" : "no-rule",
+    "CM-8(1)" : "no-rule",
+    "CM-8(2)" : "no-rule",
+    "CM-8(3)" : "no-rule",
+    "CM-8(4)" : "no-rule",
+    "CM-9" : "no-rule",
+    "CP-1" : "policy-and-procedures",
+    "CP-10" : "no-rule",
+    "CP-10(2)" : "no-rule",
+    "CP-10(4)" : "no-rule",
+    "CP-10(6)" : "no-rule",
+    "CP-2" : "no-rule",
+    "CP-2(1)" : "no-rule",
+    "CP-2(2)" : "no-rule",
+    "CP-2(3)" : "no-rule",
+    "CP-2(5)" : "no-rule",
+    "CP-2(8)" : "no-rule",
+    "CP-3" : "no-rule",
+    "CP-3(1)" : "no-rule",
+    "CP-4" : "no-rule",
+    "CP-4(1)" : "no-rule",
+    "CP-4(2)" : "no-rule",
+    "CP-6" : "no-rule",
+    "CP-6(1)" : "no-rule",
+    "CP-6(2)" : "no-rule",
+    "CP-6(3)" : "no-rule",
+    "CP-7" : "no-rule",
+    "CP-7(1)" : "no-rule",
+    "CP-7(2)" : "no-rule",
+    "CP-7(3)" : "no-rule",
+    "CP-7(4)" : "no-rule",
+    "CP-8" : "no-rule",
+    "CP-8(1)" : "no-rule",
+    "CP-8(2)" : "no-rule",
+    "CP-8(3)" : "no-rule",
+    "CP-8(4)" : "no-rule",
+    "CP-8(5)" : "no-rule",
+    "CP-9" : "no-rule",
+    "CP-9(1)" : "no-rule",
+    "CP-9(2)" : "no-rule",
+    "CP-9(3)" : "no-rule",
+    "CP-9(5)" : "no-rule",
+    "CP-9(8)" : "no-rule",
+    "IA-1" : "policy-and-procedures",
+    "IA-10" : "no-rule",
+    "IA-12" : "no-rule",
+    "IA-12(1)" : "no-rule",
+    "IA-12(2)" : "no-rule",
+    "IA-12(3)" : "no-rule",
+    "IA-12(4)" : "no-rule",
+    "IA-2" : "no-rule",
+    "IA-2(1)" : "no-rule",
+    "IA-2(12)" : "no-rule",
+    "IA-2(2)" : "no-rule",
+    "IA-2(5)" : "no-rule",
+    "IA-2(6)" : "no-rule",
+    "IA-2(8)" : "no-rule",
+    "IA-3" : "no-rule",
+    "IA-3(1)" : "no-rule",
+    "IA-4" : "no-rule",
+    "IA-4(4)" : "no-rule",
+    "IA-4(9)" : "no-rule",
+    "IA-5(14)" : "no-rule",
+    "IA-5(16)" : "no-rule",
+    "IA-5(2)" : "no-rule",
+    "IA-5(6)" : "no-rule",
+    "IA-5(7)" : "no-rule",
+    "IA-5(8)" : "no-rule",
+    "IA-6" : "no-rule",
+    "IA-7" : "no-rule",
+    "IA-8" : "no-rule",
+    "IA-8(1)" : "no-rule",
+    "IA-8(2)" : "no-rule",
+    "IA-8(4)" : "no-rule",
+    "IA-9" : "no-rule",
+    "IR-1" : "policy-and-procedures",
+    "IR-2" : "no-rule",
+    "IR-2(1)" : "no-rule",
+    "IR-2(2)" : "no-rule",
+    "IR-3" : "no-rule",
+    "IR-3(2)" : "no-rule",
+    "IR-4" : "no-rule",
+    "IR-4(1)" : "no-rule",
+    "IR-4(10)" : "no-rule",
+    "IR-4(11)" : "no-rule",
+    "IR-4(12)" : "no-rule",
+    "IR-4(13)" : "no-rule",
+    "IR-4(14)" : "no-rule",
+    "IR-4(3)" : "no-rule",
+    "IR-4(4)" : "no-rule",
+    "IR-4(6)" : "no-rule",
+    "IR-4(7)" : "no-rule",
+    "IR-4(8)" : "no-rule",
+    "IR-5" : "no-rule",
+    "IR-5(1)" : "no-rule",
+    "IR-6" : "no-rule",
+    "IR-6(1)" : "no-rule",
+    "IR-6(2)" : "no-rule",
+    "IR-6(3)" : "no-rule",
+    "IR-7" : "no-rule",
+    "IR-7(1)" : "no-rule",
+    "IR-7(2)" : "no-rule",
+    "IR-8" : "no-rule",
+    "IR-9" : "no-rule",
+    "IR-9(2)" : "no-rule",
+    "IR-9(3)" : "no-rule",
+    "IR-9(4)" : "no-rule",
+    "MA-1" : "policy-and-procedures",
+    "MA-2" : "no-rule",
+    "MA-2(2)" : "no-rule",
+    "MA-3" : "no-rule",
+    "MA-3(1)" : "no-rule",
+    "MA-3(2)" : "no-rule",
+    "MA-3(3)" : "no-rule",
+    "MA-3(4)" : "no-rule",
+    "MA-3(5)" : "no-rule",
+    "MA-3(6)" : "no-rule",
+    "MA-4" : "no-rule",
+    "MA-4(1)" : "no-rule",
+    "MA-4(3)" : "no-rule",
+    "MA-4(4)" : "no-rule",
+    "MA-4(6)" : "no-rule",
+    "MA-4(7)" : "no-rule",
+    "MA-5" : "no-rule",
+    "MA-5(1)" : "no-rule",
+    "MA-6" : "no-rule",
+    "MA-6(1)" : "no-rule",
+    "MP-1" : "policy-and-procedures",
+    "MP-3" : "no-rule",
+    "MP-4" : "no-rule",
+    "MP-5" : "no-rule",
+    "MP-6" : "no-rule",
+    "MP-6(1)" : "no-rule",
+    "MP-6(2)" : "no-rule",
+    "MP-6(3)" : "no-rule",
+    "MP-7" : "no-rule",
+    "PE-1" : "policy-and-procedures",
+    "PE-10" : "no-rule",
+    "PE-11" : "no-rule",
+    "PE-11(1)" : "no-rule",
+    "PE-12" : "no-rule",
+    "PE-13" : "no-rule",
+    "PE-13(1)" : "no-rule",
+    "PE-13(2)" : "no-rule",
+    "PE-13(4)" : "no-rule",
+    "PE-14" : "no-rule",
+    "PE-15" : "no-rule",
+    "PE-15(1)" : "no-rule",
+    "PE-16" : "no-rule",
+    "PE-17" : "no-rule",
+    "PE-18" : "no-rule",
+    "PE-2" : "no-rule",
+    "PE-22" : "no-rule",
+    "PE-23" : "no-rule",
+    "PE-3" : "no-rule",
+    "PE-3(1)" : "no-rule",
+    "PE-4" : "no-rule",
+    "PE-5" : "no-rule",
+    "PE-6" : "no-rule",
+    "PE-6(1)" : "no-rule",
+    "PE-6(4)" : "no-rule",
+    "PE-8" : "no-rule",
+    "PE-8(1)" : "no-rule",
+    "PE-8(3)" : "no-rule",
+    "PE-9" : "no-rule",
+    "PL-1" : "policy-and-procedures",
+    "PL-10" : "no-rule",
+    "PL-11" : "no-rule",
+    "PL-2" : "no-rule",
+    "PL-4" : "no-rule",
+    "PL-4(1)" : "no-rule",
+    "PL-7" : "no-rule",
+    "PL-8" : "no-rule",
+    "PL-8(1)" : "no-rule",
+    "PL-8(2)" : "no-rule",
+    "PL-9" : "no-rule",
+    "PS-1" : "policy-and-procedures",
+    "PS-2" : "no-rule",
+    "PS-3" : "no-rule",
+    "PS-3(4)" : "no-rule",
+    "PS-4" : "no-rule",
+    "PS-4(1)" : "no-rule",
+    "PS-4(2)" : "no-rule",
+    "PS-5" : "no-rule",
+    "PS-6" : "no-rule",
+    "PS-6(3)" : "no-rule",
+    "PS-7" : "no-rule",
+    "PS-8" : "no-rule",
+    "PS-9" : "no-rule",
+    "RA-1" : "policy-and-procedures",
+    "RA-10" : "no-rule",
+    "RA-2" : "no-rule",
+    "RA-3" : "no-rule",
+    "RA-3(1)" : "no-rule",
+    "RA-3(2)" : "no-rule",
+    "RA-3(3)" : "no-rule",
+    "RA-5" : "no-rule",
+    "RA-5(10)" : "no-rule",
+    "RA-5(11)" : "no-rule",
+    "RA-5(2)" : "no-rule",
+    "RA-5(4)" : "no-rule",
+    "RA-5(5)" : "no-rule",
+    "RA-7" : "no-rule",
+    "RA-9" : "no-rule",
+    "SA-1" : "policy-and-procedures",
+    "SA-10" : "no-rule",
+    "SA-10(1)" : "no-rule",
+    "SA-10(3)" : "no-rule",
+    "SA-10(7)" : "no-rule",
+    "SA-11" : "no-rule",
+    "SA-11(1)" : "no-rule",
+    "SA-11(2)" : "no-rule",
+    "SA-15" : "no-rule",
+    "SA-15(3)" : "no-rule",
+    "SA-15(7)" : "no-rule",
+    "SA-16" : "no-rule",
+    "SA-17" : "no-rule",
+    "SA-2" : "no-rule",
+    "SA-21" : "no-rule",
+    "SA-22" : "no-rule",
+    "SA-3" : "no-rule",
+    "SA-3(1)" : "no-rule",
+    "SA-3(2)" : "no-rule",
+    "SA-3(3)" : "no-rule",
+    "SA-4" : "no-rule",
+    "SA-4(1)" : "no-rule",
+    "SA-4(10)" : "no-rule",
+    "SA-4(2)" : "no-rule",
+    "SA-4(3)" : "no-rule",
+    "SA-4(5)" : "no-rule",
+    "SA-4(7)" : "no-rule",
+    "SA-4(9)" : "no-rule",
+    "SA-5" : "no-rule",
+    "SA-8" : "no-rule",
+    "SA-8(1)" : "no-rule",
+    "SA-8(10)" : "no-rule",
+    "SA-8(11)" : "no-rule",
+    "SA-8(12)" : "no-rule",
+    "SA-8(13)" : "no-rule",
+    "SA-8(14)" : "no-rule",
+    "SA-8(15)" : "no-rule",
+    "SA-8(16)" : "no-rule",
+    "SA-8(17)" : "no-rule",
+    "SA-8(18)" : "no-rule",
+    "SA-8(19)" : "no-rule",
+    "SA-8(2)" : "no-rule",
+    "SA-8(20)" : "no-rule",
+    "SA-8(21)" : "no-rule",
+    "SA-8(22)" : "no-rule",
+    "SA-8(23)" : "no-rule",
+    "SA-8(24)" : "no-rule",
+    "SA-8(25)" : "no-rule",
+    "SA-8(26)" : "no-rule",
+    "SA-8(27)" : "no-rule",
+    "SA-8(28)" : "no-rule",
+    "SA-8(29)" : "no-rule",
+    "SA-8(3)" : "no-rule",
+    "SA-8(30)" : "no-rule",
+    "SA-8(31)" : "no-rule",
+    "SA-8(32)" : "no-rule",
+    "SA-8(4)" : "no-rule",
+    "SA-8(5)" : "no-rule",
+    "SA-8(6)" : "no-rule",
+    "SA-8(7)" : "no-rule",
+    "SA-8(8)" : "no-rule",
+    "SA-8(9)" : "no-rule",
+    "SA-9" : "no-rule",
+    "SA-9(1)" : "no-rule",
+    "SA-9(2)" : "no-rule",
+    "SA-9(3)" : "no-rule",
+    "SA-9(8)" : "no-rule",
+    "SC-1" : "policy-and-procedures",
+    "SC-10" : "no-rule",
+    "SC-12" : "no-rule",
+    "SC-12(1)" : "no-rule",
+    "SC-13" : "no-rule",
+    "SC-15" : "no-rule",
+    "SC-16" : "no-rule",
+    "SC-16(1)" : "no-rule",
+    "SC-16(2)" : "no-rule",
+    "SC-16(3)" : "no-rule",
+    "SC-17" : "no-rule",
+    "SC-18" : "no-rule",
+    "SC-18(1)" : "no-rule",
+    "SC-18(2)" : "no-rule",
+    "SC-18(3)" : "no-rule",
+    "SC-18(4)" : "no-rule",
+    "SC-2" : "no-rule",
+    "SC-20" : "no-rule",
+    "SC-22" : "no-rule",
+    "SC-23" : "no-rule",
+    "SC-23(1)" : "no-rule",
+    "SC-23(3)" : "no-rule",
+    "SC-23(5)" : "no-rule",
+    "SC-24" : "no-rule",
+    "SC-28(1)" : "no-rule",
+    "SC-3" : "no-rule",
+    "SC-38" : "no-rule",
+    "SC-41" : "no-rule",
+    "SC-45" : "no-rule",
+    "SC-47" : "no-rule",
+    "SC-5" : "no-rule",
+    "SC-5(1)" : "no-rule",
+    "SC-5(2)" : "no-rule",
+    "SC-5(3)" : "no-rule",
+    "SC-7" : "no-rule",
+    "SC-7(11)" : "no-rule",
+    "SC-7(12)" : "no-rule",
+    "SC-7(13)" : "no-rule",
+    "SC-7(14)" : "no-rule",
+    "SC-7(15)" : "no-rule",
+    "SC-7(18)" : "no-rule",
+    "SC-7(21)" : "no-rule",
+    "SC-7(25)" : "no-rule",
+    "SC-7(28)" : "no-rule",
+    "SC-7(29)" : "no-rule",
+    "SC-7(3)" : "no-rule",
+    "SC-7(4)" : "no-rule",
+    "SC-7(5)" : "no-rule",
+    "SC-7(7)" : "no-rule",
+    "SC-7(8)" : "no-rule",
+    "SC-7(9)" : "no-rule",
+    "SC-8" : "no-rule",
+    "SC-8(1)" : "no-rule",
+    "SC-8(2)" : "no-rule",
+    "SI-1" : "policy-and-procedures",
+    "SI-10" : "no-rule",
+    "SI-10(3)" : "no-rule",
+    "SI-10(5)" : "no-rule",
+    "SI-10(6)" : "no-rule",
+    "SI-12" : "no-rule",
+    "SI-12(3)" : "no-rule",
+    "SI-15" : "no-rule",
+    "SI-16" : "no-rule",
+    "SI-2" : "no-rule",
+    "SI-2(2)" : "no-rule",
+    "SI-2(3)" : "no-rule",
+    "SI-2(4)" : "no-rule",
+    "SI-2(6)" : "no-rule",
+    "SI-21" : "no-rule",
+    "SI-3" : "no-rule",
+    "SI-3(10)" : "no-rule",
+    "SI-4" : "no-rule",
+    "SI-4(1)" : "no-rule",
+    "SI-4(10)" : "no-rule",
+    "SI-4(11)" : "no-rule",
+    "SI-4(12)" : "no-rule",
+    "SI-4(14)" : "no-rule",
+    "SI-4(15)" : "no-rule",
+    "SI-4(16)" : "no-rule",
+    "SI-4(19)" : "no-rule",
+    "SI-4(2)" : "no-rule",
+    "SI-4(20)" : "no-rule",
+    "SI-4(22)" : "no-rule",
+    "SI-4(23)" : "no-rule",
+    "SI-4(24)" : "no-rule",
+    "SI-4(25)" : "no-rule",
+    "SI-4(4)" : "no-rule",
+    "SI-4(5)" : "no-rule",
+    "SI-5" : "no-rule",
+    "SI-5(1)" : "no-rule",
+    "SI-6" : "no-rule",
+    "SI-6(3)" : "no-rule",
+    "SI-7" : "no-rule",
+    "SI-7(1)" : "no-rule",
+    "SI-7(10)" : "no-rule",
+    "SI-7(15)" : "no-rule",
+    "SI-7(17)" : "no-rule",
+    "SI-7(2)" : "no-rule",
+    "SI-7(7)" : "no-rule",
+    "SI-7(8)" : "no-rule",
+    "SI-7(9)" : "no-rule",
+    "SI-8" : "no-rule",
+    "SI-8(2)" : "no-rule",
+    "SR-1" : "policy-and-procedures",
+    "SR-10" : "no-rule",
+    "SR-11" : "no-rule",
+    "SR-11(1)" : "no-rule",
+    "SR-11(2)" : "no-rule",
+    "SR-12" : "no-rule",
+    "SR-2" : "no-rule",
+    "SR-2(1)" : "no-rule",
+    "SR-3" : "no-rule",
+    "SR-3(1)" : "no-rule",
+    "SR-3(2)" : "no-rule",
+    "SR-3(3)" : "no-rule",
+    "SR-4" : "no-rule",
+    "SR-5" : "no-rule",
+    "SR-5(1)" : "no-rule",
+    "SR-5(2)" : "no-rule",
+    "SR-6" : "no-rule",
+    "SR-6(1)" : "no-rule",
+    "SR-7" : "no-rule",
+    "SR-8" : "no-rule",
+    "SR-9" : "no-rule",
+    "SR-9(1)" : "no-rule"
+  },
+  "unmatchedControls" : [
+    "AC-1",
+    "AC-10",
+    "AC-12",
+    "AC-12(1)",
+    "AC-12(2)",
+    "AC-14",
+    "AC-16",
+    "AC-16(6)",
+    "AC-16(7)",
+    "AC-17(10)",
+    "AC-17(2)",
+    "AC-17(4)",
+    "AC-17(6)",
+    "AC-17(9)",
+    "AC-18",
+    "AC-18(1)",
+    "AC-18(3)",
+    "AC-18(4)",
+    "AC-18(5)",
+    "AC-19(5)",
+    "AC-2",
+    "AC-2(1)",
+    "AC-2(11)",
+    "AC-2(12)",
+    "AC-2(13)",
+    "AC-2(2)",
+    "AC-2(3)",
+    "AC-2(4)",
+    "AC-2(5)",
+    "AC-2(7)",
+    "AC-2(9)",
+    "AC-20(3)",
+    "AC-22",
+    "AC-3(4)",
+    "AC-4",
+    "AC-4(4)",
+    "AC-5",
+    "AC-6",
+    "AC-6(1)",
+    "AC-6(10)",
+    "AC-6(2)",
+    "AC-6(3)",
+    "AC-6(5)",
+    "AC-6(7)",
+    "AC-6(8)",
+    "AC-6(9)",
+    "AC-8",
+    "AT-1",
+    "AT-2",
+    "AT-2(2)",
+    "AT-2(3)",
+    "AT-2(4)",
+    "AT-2(5)",
+    "AT-2(6)",
+    "AT-3",
+    "AT-3(1)",
+    "AT-3(2)",
+    "AT-4",
+    "AT-6",
+    "AU-1",
+    "AU-10",
+    "AU-11",
+    "AU-11(1)",
+    "AU-12",
+    "AU-12(3)",
+    "AU-14",
+    "AU-14(1)",
+    "AU-14(3)",
+    "AU-16",
+    "AU-16(1)",
+    "AU-16(2)",
+    "AU-2",
+    "AU-3",
+    "AU-3(1)",
+    "AU-4",
+    "AU-4(1)",
+    "AU-5",
+    "AU-5(1)",
+    "AU-5(2)",
+    "AU-6",
+    "AU-6(1)",
+    "AU-6(3)",
+    "AU-6(4)",
+    "AU-6(5)",
+    "AU-6(6)",
+    "AU-7",
+    "AU-7(1)",
+    "AU-8",
+    "AU-9",
+    "AU-9(2)",
+    "AU-9(3)",
+    "AU-9(4)",
+    "AU-9(5)",
+    "AU-9(6)",
+    "CA-1",
+    "CA-2",
+    "CA-2(1)",
+    "CA-2(2)",
+    "CA-3",
+    "CA-3(6)",
+    "CA-5",
+    "CA-6",
+    "CA-7",
+    "CA-7(1)",
+    "CA-7(3)",
+    "CA-7(4)",
+    "CA-7(5)",
+    "CA-7(6)",
+    "CA-8",
+    "CA-8(1)",
+    "CA-8(3)",
+    "CA-9",
+    "CM-1",
+    "CM-10",
+    "CM-10(1)",
+    "CM-12",
+    "CM-12(1)",
+    "CM-14",
+    "CM-2",
+    "CM-2(2)",
+    "CM-2(3)",
+    "CM-2(7)",
+    "CM-3",
+    "CM-3(1)",
+    "CM-3(2)",
+    "CM-3(4)",
+    "CM-3(5)",
+    "CM-3(6)",
+    "CM-3(7)",
+    "CM-3(8)",
+    "CM-4",
+    "CM-4(1)",
+    "CM-4(2)",
+    "CM-5(1)",
+    "CM-5(5)",
+    "CM-5(6)",
+    "CM-6(1)",
+    "CM-6(2)",
+    "CM-7(2)",
+    "CM-7(3)",
+    "CM-7(5)",
+    "CM-7(8)",
+    "CM-7(9)",
+    "CM-8",
+    "CM-8(1)",
+    "CM-8(2)",
+    "CM-8(3)",
+    "CM-8(4)",
+    "CM-9",
+    "CP-1",
+    "CP-10",
+    "CP-10(2)",
+    "CP-10(4)",
+    "CP-10(6)",
+    "CP-2",
+    "CP-2(1)",
+    "CP-2(2)",
+    "CP-2(3)",
+    "CP-2(5)",
+    "CP-2(8)",
+    "CP-3",
+    "CP-3(1)",
+    "CP-4",
+    "CP-4(1)",
+    "CP-4(2)",
+    "CP-6",
+    "CP-6(1)",
+    "CP-6(2)",
+    "CP-6(3)",
+    "CP-7",
+    "CP-7(1)",
+    "CP-7(2)",
+    "CP-7(3)",
+    "CP-7(4)",
+    "CP-8",
+    "CP-8(1)",
+    "CP-8(2)",
+    "CP-8(3)",
+    "CP-8(4)",
+    "CP-8(5)",
+    "CP-9",
+    "CP-9(1)",
+    "CP-9(2)",
+    "CP-9(3)",
+    "CP-9(5)",
+    "CP-9(8)",
+    "IA-1",
+    "IA-10",
+    "IA-12",
+    "IA-12(1)",
+    "IA-12(2)",
+    "IA-12(3)",
+    "IA-12(4)",
+    "IA-2",
+    "IA-2(1)",
+    "IA-2(12)",
+    "IA-2(2)",
+    "IA-2(5)",
+    "IA-2(6)",
+    "IA-2(8)",
+    "IA-3",
+    "IA-3(1)",
+    "IA-4",
+    "IA-4(4)",
+    "IA-4(9)",
+    "IA-5(14)",
+    "IA-5(16)",
+    "IA-5(2)",
+    "IA-5(6)",
+    "IA-5(7)",
+    "IA-5(8)",
+    "IA-6",
+    "IA-7",
+    "IA-8",
+    "IA-8(1)",
+    "IA-8(2)",
+    "IA-8(4)",
+    "IA-9",
+    "IR-1",
+    "IR-2",
+    "IR-2(1)",
+    "IR-2(2)",
+    "IR-3",
+    "IR-3(2)",
+    "IR-4",
+    "IR-4(1)",
+    "IR-4(10)",
+    "IR-4(11)",
+    "IR-4(12)",
+    "IR-4(13)",
+    "IR-4(14)",
+    "IR-4(3)",
+    "IR-4(4)",
+    "IR-4(6)",
+    "IR-4(7)",
+    "IR-4(8)",
+    "IR-5",
+    "IR-5(1)",
+    "IR-6",
+    "IR-6(1)",
+    "IR-6(2)",
+    "IR-6(3)",
+    "IR-7",
+    "IR-7(1)",
+    "IR-7(2)",
+    "IR-8",
+    "IR-9",
+    "IR-9(2)",
+    "IR-9(3)",
+    "IR-9(4)",
+    "MA-1",
+    "MA-2",
+    "MA-2(2)",
+    "MA-3",
+    "MA-3(1)",
+    "MA-3(2)",
+    "MA-3(3)",
+    "MA-3(4)",
+    "MA-3(5)",
+    "MA-3(6)",
+    "MA-4",
+    "MA-4(1)",
+    "MA-4(3)",
+    "MA-4(4)",
+    "MA-4(6)",
+    "MA-4(7)",
+    "MA-5",
+    "MA-5(1)",
+    "MA-6",
+    "MA-6(1)",
+    "MP-1",
+    "MP-3",
+    "MP-4",
+    "MP-5",
+    "MP-6",
+    "MP-6(1)",
+    "MP-6(2)",
+    "MP-6(3)",
+    "MP-7",
+    "PE-1",
+    "PE-10",
+    "PE-11",
+    "PE-11(1)",
+    "PE-12",
+    "PE-13",
+    "PE-13(1)",
+    "PE-13(2)",
+    "PE-13(4)",
+    "PE-14",
+    "PE-15",
+    "PE-15(1)",
+    "PE-16",
+    "PE-17",
+    "PE-18",
+    "PE-2",
+    "PE-22",
+    "PE-23",
+    "PE-3",
+    "PE-3(1)",
+    "PE-4",
+    "PE-5",
+    "PE-6",
+    "PE-6(1)",
+    "PE-6(4)",
+    "PE-8",
+    "PE-8(1)",
+    "PE-8(3)",
+    "PE-9",
+    "PL-1",
+    "PL-10",
+    "PL-11",
+    "PL-2",
+    "PL-4",
+    "PL-4(1)",
+    "PL-7",
+    "PL-8",
+    "PL-8(1)",
+    "PL-8(2)",
+    "PL-9",
+    "PS-1",
+    "PS-2",
+    "PS-3",
+    "PS-3(4)",
+    "PS-4",
+    "PS-4(1)",
+    "PS-4(2)",
+    "PS-5",
+    "PS-6",
+    "PS-6(3)",
+    "PS-7",
+    "PS-8",
+    "PS-9",
+    "RA-1",
+    "RA-10",
+    "RA-2",
+    "RA-3",
+    "RA-3(1)",
+    "RA-3(2)",
+    "RA-3(3)",
+    "RA-5",
+    "RA-5(10)",
+    "RA-5(11)",
+    "RA-5(2)",
+    "RA-5(4)",
+    "RA-5(5)",
+    "RA-7",
+    "RA-9",
+    "SA-1",
+    "SA-10",
+    "SA-10(1)",
+    "SA-10(3)",
+    "SA-10(7)",
+    "SA-11",
+    "SA-11(1)",
+    "SA-11(2)",
+    "SA-15",
+    "SA-15(3)",
+    "SA-15(7)",
+    "SA-16",
+    "SA-17",
+    "SA-2",
+    "SA-21",
+    "SA-22",
+    "SA-3",
+    "SA-3(1)",
+    "SA-3(2)",
+    "SA-3(3)",
+    "SA-4",
+    "SA-4(1)",
+    "SA-4(10)",
+    "SA-4(2)",
+    "SA-4(3)",
+    "SA-4(5)",
+    "SA-4(7)",
+    "SA-4(9)",
+    "SA-5",
+    "SA-8",
+    "SA-8(1)",
+    "SA-8(10)",
+    "SA-8(11)",
+    "SA-8(12)",
+    "SA-8(13)",
+    "SA-8(14)",
+    "SA-8(15)",
+    "SA-8(16)",
+    "SA-8(17)",
+    "SA-8(18)",
+    "SA-8(19)",
+    "SA-8(2)",
+    "SA-8(20)",
+    "SA-8(21)",
+    "SA-8(22)",
+    "SA-8(23)",
+    "SA-8(24)",
+    "SA-8(25)",
+    "SA-8(26)",
+    "SA-8(27)",
+    "SA-8(28)",
+    "SA-8(29)",
+    "SA-8(3)",
+    "SA-8(30)",
+    "SA-8(31)",
+    "SA-8(32)",
+    "SA-8(4)",
+    "SA-8(5)",
+    "SA-8(6)",
+    "SA-8(7)",
+    "SA-8(8)",
+    "SA-8(9)",
+    "SA-9",
+    "SA-9(1)",
+    "SA-9(2)",
+    "SA-9(3)",
+    "SA-9(8)",
+    "SC-1",
+    "SC-10",
+    "SC-12",
+    "SC-12(1)",
+    "SC-13",
+    "SC-15",
+    "SC-16",
+    "SC-16(1)",
+    "SC-16(2)",
+    "SC-16(3)",
+    "SC-17",
+    "SC-18",
+    "SC-18(1)",
+    "SC-18(2)",
+    "SC-18(3)",
+    "SC-18(4)",
+    "SC-2",
+    "SC-20",
+    "SC-22",
+    "SC-23",
+    "SC-23(1)",
+    "SC-23(3)",
+    "SC-23(5)",
+    "SC-24",
+    "SC-28(1)",
+    "SC-3",
+    "SC-38",
+    "SC-41",
+    "SC-45",
+    "SC-47",
+    "SC-5",
+    "SC-5(1)",
+    "SC-5(2)",
+    "SC-5(3)",
+    "SC-7",
+    "SC-7(11)",
+    "SC-7(12)",
+    "SC-7(13)",
+    "SC-7(14)",
+    "SC-7(15)",
+    "SC-7(18)",
+    "SC-7(21)",
+    "SC-7(25)",
+    "SC-7(28)",
+    "SC-7(29)",
+    "SC-7(3)",
+    "SC-7(4)",
+    "SC-7(5)",
+    "SC-7(7)",
+    "SC-7(8)",
+    "SC-7(9)",
+    "SC-8",
+    "SC-8(1)",
+    "SC-8(2)",
+    "SI-1",
+    "SI-10",
+    "SI-10(3)",
+    "SI-10(5)",
+    "SI-10(6)",
+    "SI-12",
+    "SI-12(3)",
+    "SI-15",
+    "SI-16",
+    "SI-2",
+    "SI-2(2)",
+    "SI-2(3)",
+    "SI-2(4)",
+    "SI-2(6)",
+    "SI-21",
+    "SI-3",
+    "SI-3(10)",
+    "SI-4",
+    "SI-4(1)",
+    "SI-4(10)",
+    "SI-4(11)",
+    "SI-4(12)",
+    "SI-4(14)",
+    "SI-4(15)",
+    "SI-4(16)",
+    "SI-4(19)",
+    "SI-4(2)",
+    "SI-4(20)",
+    "SI-4(22)",
+    "SI-4(23)",
+    "SI-4(24)",
+    "SI-4(25)",
+    "SI-4(4)",
+    "SI-4(5)",
+    "SI-5",
+    "SI-5(1)",
+    "SI-6",
+    "SI-6(3)",
+    "SI-7",
+    "SI-7(1)",
+    "SI-7(10)",
+    "SI-7(15)",
+    "SI-7(17)",
+    "SI-7(2)",
+    "SI-7(7)",
+    "SI-7(8)",
+    "SI-7(9)",
+    "SI-8",
+    "SI-8(2)",
+    "SR-1",
+    "SR-10",
+    "SR-11",
+    "SR-11(1)",
+    "SR-11(2)",
+    "SR-12",
+    "SR-2",
+    "SR-2(1)",
+    "SR-3",
+    "SR-3(1)",
+    "SR-3(2)",
+    "SR-3(3)",
+    "SR-4",
+    "SR-5",
+    "SR-5(1)",
+    "SR-5(2)",
+    "SR-6",
+    "SR-6(1)",
+    "SR-7",
+    "SR-8",
+    "SR-9",
+    "SR-9(1)"
+  ]
+}

@@ -3,17 +3,19 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
-        C0B000000000000000000001 = {isa = PBXBuildFile; productRef = C0B000000000000000000011; };
-        C0B000000000000000000002 = {isa = PBXBuildFile; productRef = C0B000000000000000000011; };
+		434B9D7030BB809900EE0824 /* CNSSICommands in Frameworks */ = {isa = PBXBuildFile; productRef = 434B9D6F30BB809900EE0824 /* CNSSICommands */; };
+		43B3216030BB808B007163D6 /* CNSSICommands in Frameworks */ = {isa = PBXBuildFile; productRef = 43B3215F30BB808B007163D6 /* CNSSICommands */; };
+		43B5D94E30BB808B00384177 /* CNSSICommands in Frameworks */ = {isa = PBXBuildFile; productRef = 43B5D94D30BB808B00384177 /* CNSSICommands */; };
 		A10000000000000000000001 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* main.swift */; };
 		A10000000000000000000002 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* main.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		43C6960A30BB8092004F8070 /* cnssi */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = cnssi; sourceTree = BUILT_PRODUCTS_DIR; };
 		A20000000000000000000001 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		A20000000000000000000002 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		A20000000000000000000003 /* cnssi-baseline-generator */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "cnssi-baseline-generator"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -25,12 +27,24 @@
 		A20000000000000000000009 /* scripts */ = {isa = PBXFileReference; lastKnownFileType = folder; path = scripts; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4364A4B630BB8093005B4BD0 /* cnssi */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = cnssi; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
+		430349BF30BB809200C7310E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				434B9D7030BB809900EE0824 /* CNSSICommands in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A30000000000000000000001 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-                C0B000000000000000000001,
+				43B3216030BB808B007163D6 /* CNSSICommands in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -38,7 +52,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-                C0B000000000000000000002,
+				43B5D94E30BB808B00384177 /* CNSSICommands in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -63,6 +77,7 @@
 			children = (
 				A40000000000000000000003 /* cnssi-baseline-generator */,
 				A40000000000000000000004 /* cnssi-merge */,
+				4364A4B630BB8093005B4BD0 /* cnssi */,
 			);
 			path = Sources;
 			sourceTree = "<group>";
@@ -88,6 +103,7 @@
 			children = (
 				A20000000000000000000003 /* cnssi-baseline-generator */,
 				A20000000000000000000004 /* cnssi-merge */,
+				43C6960A30BB8092004F8070 /* cnssi */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,6 +111,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		43C6960930BB8092004F8070 /* cnssi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 43C6960D30BB8092004F8070 /* Build configuration list for PBXNativeTarget "cnssi" */;
+			buildPhases = (
+				43E11E3630BB809200F61527 /* Sources */,
+				430349BF30BB809200C7310E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4364A4B630BB8093005B4BD0 /* cnssi */,
+			);
+			name = cnssi;
+			packageProductDependencies = (
+				434B9D6F30BB809900EE0824 /* CNSSICommands */,
+			);
+			productName = cnssi;
+			productReference = 43C6960A30BB8092004F8070 /* cnssi */;
+			productType = "com.apple.product-type.tool";
+		};
 		A50000000000000000000001 /* cnssi-baseline-generator */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A80000000000000000000002 /* Build configuration list for PBXNativeTarget "cnssi-baseline-generator" */;
@@ -106,8 +144,10 @@
 			);
 			dependencies = (
 			);
-			packageProductDependencies = (C0B000000000000000000011);
-            name = "cnssi-baseline-generator";
+			name = "cnssi-baseline-generator";
+			packageProductDependencies = (
+				43B3215F30BB808B007163D6 /* CNSSICommands */,
+			);
 			productName = "cnssi-baseline-generator";
 			productReference = A20000000000000000000003 /* cnssi-baseline-generator */;
 			productType = "com.apple.product-type.tool";
@@ -123,8 +163,10 @@
 			);
 			dependencies = (
 			);
-			packageProductDependencies = (C0B000000000000000000011);
-            name = "cnssi-merge";
+			name = "cnssi-merge";
+			packageProductDependencies = (
+				43B5D94D30BB808B00384177 /* CNSSICommands */,
+			);
 			productName = "cnssi-merge";
 			productReference = A20000000000000000000004 /* cnssi-merge */;
 			productType = "com.apple.product-type.tool";
@@ -154,18 +196,28 @@
 				Base,
 			);
 			mainGroup = A40000000000000000000001;
+			packageReferences = (
+				C0B000000000000000000010 /* XCLocalSwiftPackageReference "." */,
+			);
 			productRefGroup = A40000000000000000000005 /* Products */;
-			packageReferences = (C0B000000000000000000010);
-            projectDirPath = "";
+			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				A50000000000000000000001 /* cnssi-baseline-generator */,
 				A50000000000000000000002 /* cnssi-merge */,
+				43C6960930BB8092004F8070 /* cnssi */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXSourcesBuildPhase section */
+		43E11E3630BB809200F61527 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A70000000000000000000001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -184,14 +236,23 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
-/* Begin XCLocalSwiftPackageReference section */
-        C0B000000000000000000010 = {isa = XCLocalSwiftPackageReference; relativePath = .; };
-/* End XCLocalSwiftPackageReference section */
-/* Begin XCSwiftPackageProductDependency section */
-        C0B000000000000000000011 = {isa = XCSwiftPackageProductDependency; productName = CNSSIWorkflow; };
-/* End XCSwiftPackageProductDependency section */
-
 /* Begin XCBuildConfiguration section */
+		43C6960B30BB8092004F8070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		43C6960C30BB8092004F8070 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
 		A90000000000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -210,7 +271,6 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 6.0;
-                SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 			};
 			name = Debug;
 		};
@@ -229,7 +289,6 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 6.0;
-                SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 			};
 			name = Release;
 		};
@@ -268,6 +327,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		43C6960D30BB8092004F8070 /* Build configuration list for PBXNativeTarget "cnssi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				43C6960B30BB8092004F8070 /* Debug */,
+				43C6960C30BB8092004F8070 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A80000000000000000000001 /* Build configuration list for PBXProject "macos_security_cnssi" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -296,6 +364,31 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		C0B000000000000000000010 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		434B9D6F30BB809900EE0824 /* CNSSICommands */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C0B000000000000000000010 /* XCLocalSwiftPackageReference "." */;
+			productName = CNSSICommands;
+		};
+		43B3215F30BB808B007163D6 /* CNSSICommands */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C0B000000000000000000010 /* XCLocalSwiftPackageReference "." */;
+			productName = CNSSICommands;
+		};
+		43B5D94D30BB808B00384177 /* CNSSICommands */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C0B000000000000000000010 /* XCLocalSwiftPackageReference "." */;
+			productName = CNSSICommands;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A60000000000000000000001 /* Project object */;
 }

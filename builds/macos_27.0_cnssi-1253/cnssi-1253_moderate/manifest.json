@@ -1,0 +1,34 @@
+{
+  "baselineID" : "cnssi-1253_moderate_macos_27.0",
+  "exclusions" : {
+    "auth_smartcard_certificate_trust_enforce_high" : "Select auth_smartcard_certificate_trust_enforce_moderate, matching the upstream 800-53r5_moderate_macos_27.0 baseline. Both variants map to IA-5(2) and SC-17; retaining both would specify conflicting trust settings. The moderate variant uses soft revocation checking, so authentication succeeds when the OCSP or CRL server is unreachable."
+  },
+  "framework" : "cnssi-1253",
+  "mappingInputs" : [
+    {
+      "filename" : "cnssi-1253_availability_moderate.csv",
+      "id" : "availability",
+      "sha256" : "f71a8b15e842b300124979fca742e830ee47cdd7191ec581d25b29e9bea9b217"
+    },
+    {
+      "filename" : "cnssi-1253_confidentiality_moderate.csv",
+      "id" : "confidentiality",
+      "sha256" : "7f564e7005b0609284de05fbde250a96459069b19c330094e66a67a5e97de8be"
+    },
+    {
+      "filename" : "cnssi-1253_integrity_moderate.csv",
+      "id" : "integrity",
+      "sha256" : "f933789ee15cb3516111ffb807b072da8746744a3f738d3c6b097f6b9e33b02b"
+    }
+  ],
+  "packageVersion" : "0.6.0-dev",
+  "repositoryPath" : "../macos_security",
+  "repositoryRevision" : "cc1cc8c857fab06877e7fc5cb52ae217efdea1fc",
+  "ruleCount" : 258,
+  "rulesSHA256" : "0c760fe2be8f3ecd437a83921aaf7a04380fd3b760c694e74ba0b8592c951482",
+  "schemaSHA256" : {
+    "mscp_baseline.json" : "a656649738d836b24196f1dd1a19698cb0b6801b362aa3712a8c5373839af541",
+    "mscp_rule.json" : "0010ffe1de6a48c5ecb4016bab9e35ee4723df0b0214c13bebb902ca36498bd2"
+  },
+  "targetVersion" : "27.0"
+}

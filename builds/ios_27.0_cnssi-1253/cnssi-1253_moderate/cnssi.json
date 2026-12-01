@@ -1,0 +1,1028 @@
+{
+  "baselineID" : "cnssi-1253_moderate_ios_27.0",
+  "codesByRule" : {
+    "icloud_backup_disabled" : [
+      "CM",
+      "IM"
+    ],
+    "icloud_drive_disable" : [
+      "CM",
+      "IM"
+    ],
+    "icloud_enterprisebook_metadata_sync_disable" : [
+      "CM",
+      "IM"
+    ],
+    "icloud_keychain_disable" : [
+      "CM",
+      "IM"
+    ],
+    "icloud_managed_apps_store_data_disabled" : [
+      "CM",
+      "IM"
+    ],
+    "icloud_photo_stream_disable" : [
+      "CM",
+      "IM"
+    ],
+    "icloud_photos_disable" : [
+      "CM",
+      "IM"
+    ],
+    "icloud_shared_photo_stream_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_account_modification_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_airdrop_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_airdrop_unmanaged_destination_enable" : [
+      "CM",
+      "IM"
+    ],
+    "os_airplay_incoming_password_require" : [
+      "CM",
+      "IM"
+    ],
+    "os_airplay_outgoing_password_require" : [
+      "CM",
+      "IM"
+    ],
+    "os_airprint_credential_storage_disable" : [
+      "IM"
+    ],
+    "os_airprint_force_trusted_TLS" : [
+      "CM",
+      "IM"
+    ],
+    "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_allow_documents_managed_sources_unmanaged_destinations_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_allow_documents_unmanaged_sources_managed_destinations_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_allow_enterprise_trust_disabled" : [
+      "CM",
+      "IM"
+    ],
+    "os_allow_prerelease_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_apple_watch_pairing_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_apple_watch_wrist_detection_enable" : [
+      "CM",
+      "IM"
+    ],
+    "os_application_allow_list" : [
+      "CM",
+      "IM"
+    ],
+    "os_authentication_password_autofill_enable" : [
+      "CM",
+      "IM"
+    ],
+    "os_auto_unlock_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_automatic_app_download_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_background_security_improvement_install_enable" : [
+      "CM",
+      "IM"
+    ],
+    "os_bluetooth_modification_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_call_recording_disable" : [
+      "IM"
+    ],
+    "os_chat_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_default_browser_modification_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_default_calling_modification_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_default_messaging_modification_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_definition_lookup_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_diagnostics_reports_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_diagnostics_reports_modification_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_dictation_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_enterprise_books_disable" : [
+      "IM"
+    ],
+    "os_erase_contents_and_settings_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_esim_delete" : [
+      "CM"
+    ],
+    "os_facetime_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_files_network_drive_access_disable" : [
+      "CM"
+    ],
+    "os_files_usb_drive_access_disable" : [
+      "CM"
+    ],
+    "os_find_my_friends_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_force_date_and_time_enable" : [
+      "IM"
+    ],
+    "os_force_encrypted_backups_enable" : [
+      "CM",
+      "IM",
+      "AM"
+    ],
+    "os_genmoji_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_handoff_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_hide_apps_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_ibeacon_airprint_disable" : [
+      "IM"
+    ],
+    "os_image_playground_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_image_wand_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_install_configuration_profile_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_install_vpn_configuration_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_iphone_mirroring_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_iphone_widgets_on_mac_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_limit_ad_tracking_enable" : [
+      "CM",
+      "IM"
+    ],
+    "os_mail_maildrop_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_mail_move_messages_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_mail_smart_reply_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_mail_summary_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_marketplace_prevent" : [
+      "CM",
+      "IM"
+    ],
+    "os_modify_cellular_data_app_settings_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_movie_content_allowed" : [
+      "CM",
+      "IM"
+    ],
+    "os_new_device_proximity_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_notes_transcription_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_notes_transcription_summary_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_on_device_dictation_enforce" : [
+      "CM",
+      "IM"
+    ],
+    "os_on_device_translation_enforce" : [
+      "CM",
+      "IM"
+    ],
+    "os_pairing_non_configurator_hosts_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_password_proximity_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_password_sharing_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_personalized_advertising_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_personalized_handwriting_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_rapid_security_responses_remove_disable" : [
+      "IM"
+    ],
+    "os_require_managed_pasteboard_enforce" : [
+      "CM"
+    ],
+    "os_safari_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_safari_password_autofill_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_safari_reader_summary_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_screenshots_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_secure_enclave" : [
+      "CM",
+      "IM"
+    ],
+    "os_secure_name_resolution" : [
+      "IM"
+    ],
+    "os_show_calendar_lock_screen_disable" : [
+      "CM"
+    ],
+    "os_show_control_center_lock_screen_disable" : [
+      "CM"
+    ],
+    "os_show_notification_center_lock_screen_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_siri_server_logging_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_siri_user_generated_content_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_siri_when_locked_disabled" : [
+      "CM",
+      "IM"
+    ],
+    "os_spell_check_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_supervised_mdm_require" : [
+      "IM"
+    ],
+    "os_system_settings_find_my_device_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_system_settings_find_my_friends_modification_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_tv_content_allowed" : [
+      "CM",
+      "IM"
+    ],
+    "os_user_ui_app_installation_prohibit" : [
+      "CM",
+      "IM"
+    ],
+    "os_visual_intelligence_summary" : [
+      "CM",
+      "IM"
+    ],
+    "os_voice_dialing_when_locked_disabled" : [
+      "CM",
+      "IM"
+    ],
+    "os_web_distribution_app_installation_disable" : [
+      "CM",
+      "IM"
+    ],
+    "os_writing_tools_disable" : [
+      "CM",
+      "IM"
+    ],
+    "pwpolicy_account_lockout_enforce" : [
+      "CM",
+      "IM",
+      "AM"
+    ],
+    "pwpolicy_alpha_numeric_enforce" : [
+      "CM",
+      "IM"
+    ],
+    "pwpolicy_force_pin_enable" : [
+      "CM",
+      "IM"
+    ],
+    "pwpolicy_history_enforce" : [
+      "CM",
+      "IM"
+    ],
+    "pwpolicy_max_grace_period_enforce" : [
+      "CM",
+      "IM"
+    ],
+    "pwpolicy_max_inactivity_enforce" : [
+      "CM",
+      "IM"
+    ],
+    "pwpolicy_minimum_length_enforce" : [
+      "CM",
+      "IM"
+    ],
+    "pwpolicy_simple_sequence_disable" : [
+      "CM",
+      "IM"
+    ],
+    "system_settings_background_security_improvement_removal_disable" : [
+      "IM"
+    ],
+    "system_settings_external_intelligence_disable" : [
+      "CM",
+      "IM"
+    ],
+    "system_settings_external_intelligence_sign_in_disable" : [
+      "CM",
+      "IM"
+    ],
+    "system_settings_siri_ai_disable" : [
+      "CM",
+      "IM"
+    ],
+    "system_settings_siri_disable" : [
+      "CM",
+      "IM"
+    ],
+    "system_settings_usb_restricted_mode" : [
+      "CM",
+      "IM",
+      "AM"
+    ]
+  },
+  "curationDigest" : "9c6b26707b8f3e380e75598547a2bd45a118425b8103b862eac89d5346172567",
+  "excludedRules" : {
+
+  },
+  "manifest" : {
+    "baselineID" : "cnssi-1253_moderate_ios_27.0",
+    "exclusions" : {
+
+    },
+    "framework" : "cnssi-1253",
+    "mappingInputs" : [
+      {
+        "filename" : "cnssi-1253_availability_moderate.csv",
+        "id" : "availability",
+        "sha256" : "f71a8b15e842b300124979fca742e830ee47cdd7191ec581d25b29e9bea9b217"
+      },
+      {
+        "filename" : "cnssi-1253_confidentiality_moderate.csv",
+        "id" : "confidentiality",
+        "sha256" : "7f564e7005b0609284de05fbde250a96459069b19c330094e66a67a5e97de8be"
+      },
+      {
+        "filename" : "cnssi-1253_integrity_moderate.csv",
+        "id" : "integrity",
+        "sha256" : "f933789ee15cb3516111ffb807b072da8746744a3f738d3c6b097f6b9e33b02b"
+      }
+    ],
+    "packageVersion" : "0.6.0-dev",
+    "repositoryPath" : "../macos_security",
+    "repositoryRevision" : "cc1cc8c857fab06877e7fc5cb52ae217efdea1fc",
+    "ruleCount" : 113,
+    "rulesSHA256" : "0c760fe2be8f3ecd437a83921aaf7a04380fd3b760c694e74ba0b8592c951482",
+    "schemaSHA256" : {
+      "mscp_baseline.json" : "a656649738d836b24196f1dd1a19698cb0b6801b362aa3712a8c5373839af541",
+      "mscp_rule.json" : "0010ffe1de6a48c5ecb4016bab9e35ee4723df0b0214c13bebb902ca36498bd2"
+    },
+    "targetVersion" : "27.0"
+  },
+  "mappingDigest" : "9f307b6e9e1a76f46c4a6e2474458f479ddad776334490fc6238c388b832c125",
+  "organizationDefinedValueRules" : [
+
+  ],
+  "outputPath" : "builds/ios_27.0_cnssi-1253/cnssi-1253_moderate",
+  "profile" : {
+    "availability" : "moderate",
+    "confidentiality" : "moderate",
+    "integrity" : "moderate"
+  },
+  "ruleIDs" : [
+    "icloud_backup_disabled",
+    "icloud_drive_disable",
+    "icloud_enterprisebook_metadata_sync_disable",
+    "icloud_keychain_disable",
+    "icloud_managed_apps_store_data_disabled",
+    "icloud_photo_stream_disable",
+    "icloud_photos_disable",
+    "icloud_shared_photo_stream_disable",
+    "os_account_modification_disable",
+    "os_airdrop_disable",
+    "os_airdrop_unmanaged_destination_enable",
+    "os_airplay_incoming_password_require",
+    "os_airplay_outgoing_password_require",
+    "os_airprint_credential_storage_disable",
+    "os_airprint_force_trusted_TLS",
+    "os_allow_contacts_read_managed_sources_unmanaged_destinations_disable",
+    "os_allow_contacts_write_managed_sources_unmanaged_destinations_disable",
+    "os_allow_documents_managed_sources_unmanaged_destinations_disable",
+    "os_allow_documents_unmanaged_sources_managed_destinations_disable",
+    "os_allow_enterprise_trust_disabled",
+    "os_allow_prerelease_disable",
+    "os_apple_watch_pairing_disable",
+    "os_apple_watch_wrist_detection_enable",
+    "os_application_allow_list",
+    "os_authentication_password_autofill_enable",
+    "os_auto_unlock_disable",
+    "os_automatic_app_download_disable",
+    "os_background_security_improvement_install_enable",
+    "os_bluetooth_modification_disable",
+    "os_call_recording_disable",
+    "os_chat_disable",
+    "os_default_browser_modification_disable",
+    "os_default_calling_modification_disable",
+    "os_default_messaging_modification_disable",
+    "os_definition_lookup_disable",
+    "os_diagnostics_reports_disable",
+    "os_diagnostics_reports_modification_disable",
+    "os_dictation_disable",
+    "os_enterprise_books_disable",
+    "os_erase_contents_and_settings_disable",
+    "os_esim_delete",
+    "os_facetime_disable",
+    "os_files_network_drive_access_disable",
+    "os_files_usb_drive_access_disable",
+    "os_find_my_friends_disable",
+    "os_force_date_and_time_enable",
+    "os_force_encrypted_backups_enable",
+    "os_genmoji_disable",
+    "os_handoff_disable",
+    "os_hide_apps_disable",
+    "os_ibeacon_airprint_disable",
+    "os_image_playground_disable",
+    "os_image_wand_disable",
+    "os_install_configuration_profile_disable",
+    "os_install_vpn_configuration_disable",
+    "os_iphone_mirroring_disable",
+    "os_iphone_widgets_on_mac_disable",
+    "os_limit_ad_tracking_enable",
+    "os_mail_maildrop_disable",
+    "os_mail_move_messages_disable",
+    "os_mail_smart_reply_disable",
+    "os_mail_summary_disable",
+    "os_marketplace_prevent",
+    "os_modify_cellular_data_app_settings_disable",
+    "os_movie_content_allowed",
+    "os_new_device_proximity_disable",
+    "os_notes_transcription_disable",
+    "os_notes_transcription_summary_disable",
+    "os_on_device_dictation_enforce",
+    "os_on_device_translation_enforce",
+    "os_pairing_non_configurator_hosts_disable",
+    "os_password_proximity_disable",
+    "os_password_sharing_disable",
+    "os_personalized_advertising_disable",
+    "os_personalized_handwriting_disable",
+    "os_rapid_security_responses_remove_disable",
+    "os_require_managed_pasteboard_enforce",
+    "os_safari_disable",
+    "os_safari_password_autofill_disable",
+    "os_safari_reader_summary_disable",
+    "os_screenshots_disable",
+    "os_secure_enclave",
+    "os_secure_name_resolution",
+    "os_show_calendar_lock_screen_disable",
+    "os_show_control_center_lock_screen_disable",
+    "os_show_notification_center_lock_screen_disable",
+    "os_siri_server_logging_disable",
+    "os_siri_user_generated_content_disable",
+    "os_siri_when_locked_disabled",
+    "os_spell_check_disable",
+    "os_supervised_mdm_require",
+    "os_system_settings_find_my_device_disable",
+    "os_system_settings_find_my_friends_modification_disable",
+    "os_tv_content_allowed",
+    "os_user_ui_app_installation_prohibit",
+    "os_visual_intelligence_summary",
+    "os_voice_dialing_when_locked_disabled",
+    "os_web_distribution_app_installation_disable",
+    "os_writing_tools_disable",
+    "pwpolicy_account_lockout_enforce",
+    "pwpolicy_alpha_numeric_enforce",
+    "pwpolicy_force_pin_enable",
+    "pwpolicy_history_enforce",
+    "pwpolicy_max_grace_period_enforce",
+    "pwpolicy_max_inactivity_enforce",
+    "pwpolicy_minimum_length_enforce",
+    "pwpolicy_simple_sequence_disable",
+    "system_settings_background_security_improvement_removal_disable",
+    "system_settings_external_intelligence_disable",
+    "system_settings_external_intelligence_sign_in_disable",
+    "system_settings_siri_ai_disable",
+    "system_settings_siri_disable",
+    "system_settings_usb_restricted_mode"
+  ],
+  "schemaVersion" : 1,
+  "target" : {
+    "platform" : "iOS",
+    "version" : "27.0"
+  },
+  "unmatchedControls" : {
+    "AC-1" : "policy-and-procedures",
+    "AC-10" : "no-rule",
+    "AC-12" : "no-rule",
+    "AC-12(1)" : "no-rule",
+    "AC-12(2)" : "no-rule",
+    "AC-14" : "no-rule",
+    "AC-16" : "no-rule",
+    "AC-16(6)" : "no-rule",
+    "AC-16(7)" : "no-rule",
+    "AC-17(4)" : "no-rule",
+    "AC-17(6)" : "no-rule",
+    "AC-17(9)" : "no-rule",
+    "AC-18" : "no-rule",
+    "AC-18(1)" : "no-rule",
+    "AC-18(3)" : "no-rule",
+    "AC-18(4)" : "no-rule",
+    "AC-19(5)" : "no-rule",
+    "AC-2" : "no-rule",
+    "AC-2(1)" : "no-rule",
+    "AC-2(12)" : "no-rule",
+    "AC-2(13)" : "no-rule",
+    "AC-2(2)" : "no-rule",
+    "AC-2(3)" : "no-rule",
+    "AC-2(4)" : "no-rule",
+    "AC-2(5)" : "no-rule",
+    "AC-2(7)" : "no-rule",
+    "AC-2(9)" : "no-rule",
+    "AC-20(3)" : "no-rule",
+    "AC-22" : "no-rule",
+    "AC-3(4)" : "no-rule",
+    "AC-4" : "no-rule",
+    "AC-5" : "no-rule",
+    "AC-6" : "no-rule",
+    "AC-6(1)" : "no-rule",
+    "AC-6(10)" : "no-rule",
+    "AC-6(2)" : "no-rule",
+    "AC-6(5)" : "no-rule",
+    "AC-6(7)" : "no-rule",
+    "AC-6(8)" : "no-rule",
+    "AC-6(9)" : "no-rule",
+    "AC-8" : "no-rule",
+    "AT-1" : "policy-and-procedures",
+    "AT-2" : "no-rule",
+    "AT-2(2)" : "no-rule",
+    "AT-2(3)" : "no-rule",
+    "AT-2(4)" : "no-rule",
+    "AT-2(5)" : "no-rule",
+    "AT-3" : "no-rule",
+    "AT-3(1)" : "no-rule",
+    "AT-3(2)" : "no-rule",
+    "AT-4" : "no-rule",
+    "AU-1" : "policy-and-procedures",
+    "AU-10" : "no-rule",
+    "AU-11" : "no-rule",
+    "AU-11(1)" : "no-rule",
+    "AU-12" : "no-rule",
+    "AU-12(3)" : "no-rule",
+    "AU-14" : "no-rule",
+    "AU-14(1)" : "no-rule",
+    "AU-14(3)" : "no-rule",
+    "AU-16" : "no-rule",
+    "AU-16(1)" : "no-rule",
+    "AU-16(2)" : "no-rule",
+    "AU-2" : "no-rule",
+    "AU-3" : "no-rule",
+    "AU-3(1)" : "no-rule",
+    "AU-4" : "no-rule",
+    "AU-4(1)" : "no-rule",
+    "AU-5" : "no-rule",
+    "AU-5(1)" : "no-rule",
+    "AU-6" : "no-rule",
+    "AU-6(1)" : "no-rule",
+    "AU-6(3)" : "no-rule",
+    "AU-6(4)" : "no-rule",
+    "AU-7" : "no-rule",
+    "AU-7(1)" : "no-rule",
+    "AU-8" : "no-rule",
+    "AU-9" : "no-rule",
+    "AU-9(4)" : "no-rule",
+    "AU-9(6)" : "no-rule",
+    "CA-1" : "policy-and-procedures",
+    "CA-2" : "no-rule",
+    "CA-2(1)" : "no-rule",
+    "CA-3" : "no-rule",
+    "CA-3(6)" : "no-rule",
+    "CA-5" : "no-rule",
+    "CA-6" : "no-rule",
+    "CA-7" : "no-rule",
+    "CA-7(1)" : "no-rule",
+    "CA-7(3)" : "no-rule",
+    "CA-7(4)" : "no-rule",
+    "CA-7(5)" : "no-rule",
+    "CA-7(6)" : "no-rule",
+    "CA-9" : "no-rule",
+    "CM-1" : "policy-and-procedures",
+    "CM-10" : "no-rule",
+    "CM-10(1)" : "no-rule",
+    "CM-12" : "no-rule",
+    "CM-12(1)" : "no-rule",
+    "CM-14" : "no-rule",
+    "CM-2(2)" : "no-rule",
+    "CM-2(3)" : "no-rule",
+    "CM-2(7)" : "no-rule",
+    "CM-3" : "no-rule",
+    "CM-3(2)" : "no-rule",
+    "CM-3(4)" : "no-rule",
+    "CM-3(6)" : "no-rule",
+    "CM-3(7)" : "no-rule",
+    "CM-4" : "no-rule",
+    "CM-4(1)" : "no-rule",
+    "CM-4(2)" : "no-rule",
+    "CM-5(1)" : "no-rule",
+    "CM-5(5)" : "no-rule",
+    "CM-5(6)" : "no-rule",
+    "CM-6(1)" : "no-rule",
+    "CM-7(2)" : "no-rule",
+    "CM-7(3)" : "no-rule",
+    "CM-7(8)" : "no-rule",
+    "CM-7(9)" : "no-rule",
+    "CM-8" : "no-rule",
+    "CM-8(1)" : "no-rule",
+    "CM-8(2)" : "no-rule",
+    "CM-9" : "no-rule",
+    "CP-1" : "policy-and-procedures",
+    "CP-10" : "no-rule",
+    "CP-10(2)" : "no-rule",
+    "CP-2" : "no-rule",
+    "CP-2(1)" : "no-rule",
+    "CP-2(3)" : "no-rule",
+    "CP-2(8)" : "no-rule",
+    "CP-3" : "no-rule",
+    "CP-4" : "no-rule",
+    "CP-4(1)" : "no-rule",
+    "CP-6" : "no-rule",
+    "CP-6(1)" : "no-rule",
+    "CP-6(3)" : "no-rule",
+    "CP-7" : "no-rule",
+    "CP-7(1)" : "no-rule",
+    "CP-7(2)" : "no-rule",
+    "CP-7(3)" : "no-rule",
+    "CP-8" : "no-rule",
+    "CP-8(1)" : "no-rule",
+    "CP-8(2)" : "no-rule",
+    "CP-9" : "no-rule",
+    "CP-9(1)" : "no-rule",
+    "CP-9(5)" : "no-rule",
+    "IA-1" : "policy-and-procedures",
+    "IA-12" : "no-rule",
+    "IA-12(1)" : "no-rule",
+    "IA-12(2)" : "no-rule",
+    "IA-12(3)" : "no-rule",
+    "IA-2" : "no-rule",
+    "IA-2(1)" : "no-rule",
+    "IA-2(12)" : "no-rule",
+    "IA-2(2)" : "no-rule",
+    "IA-2(5)" : "no-rule",
+    "IA-2(6)" : "no-rule",
+    "IA-2(8)" : "no-rule",
+    "IA-3(1)" : "no-rule",
+    "IA-4" : "no-rule",
+    "IA-4(4)" : "no-rule",
+    "IA-4(9)" : "no-rule",
+    "IA-5(14)" : "no-rule",
+    "IA-5(16)" : "no-rule",
+    "IA-5(2)" : "no-rule",
+    "IA-5(6)" : "no-rule",
+    "IA-5(7)" : "no-rule",
+    "IA-5(8)" : "no-rule",
+    "IA-6" : "no-rule",
+    "IA-7" : "no-rule",
+    "IA-8" : "no-rule",
+    "IA-8(1)" : "no-rule",
+    "IA-8(2)" : "no-rule",
+    "IA-8(4)" : "no-rule",
+    "IA-9" : "no-rule",
+    "IR-1" : "policy-and-procedures",
+    "IR-2" : "no-rule",
+    "IR-3" : "no-rule",
+    "IR-3(2)" : "no-rule",
+    "IR-4" : "no-rule",
+    "IR-4(1)" : "no-rule",
+    "IR-4(12)" : "no-rule",
+    "IR-4(13)" : "no-rule",
+    "IR-4(14)" : "no-rule",
+    "IR-4(3)" : "no-rule",
+    "IR-4(4)" : "no-rule",
+    "IR-4(6)" : "no-rule",
+    "IR-4(7)" : "no-rule",
+    "IR-4(8)" : "no-rule",
+    "IR-5" : "no-rule",
+    "IR-5(1)" : "no-rule",
+    "IR-6" : "no-rule",
+    "IR-6(1)" : "no-rule",
+    "IR-6(2)" : "no-rule",
+    "IR-6(3)" : "no-rule",
+    "IR-7" : "no-rule",
+    "IR-7(1)" : "no-rule",
+    "IR-7(2)" : "no-rule",
+    "IR-8" : "no-rule",
+    "IR-9" : "no-rule",
+    "IR-9(2)" : "no-rule",
+    "IR-9(3)" : "no-rule",
+    "IR-9(4)" : "no-rule",
+    "MA-1" : "policy-and-procedures",
+    "MA-2" : "no-rule",
+    "MA-3" : "no-rule",
+    "MA-3(1)" : "no-rule",
+    "MA-3(2)" : "no-rule",
+    "MA-3(3)" : "no-rule",
+    "MA-3(4)" : "no-rule",
+    "MA-3(5)" : "no-rule",
+    "MA-3(6)" : "no-rule",
+    "MA-4" : "no-rule",
+    "MA-4(1)" : "no-rule",
+    "MA-4(3)" : "no-rule",
+    "MA-4(4)" : "no-rule",
+    "MA-4(6)" : "no-rule",
+    "MA-4(7)" : "no-rule",
+    "MA-5" : "no-rule",
+    "MA-6" : "no-rule",
+    "MA-6(1)" : "no-rule",
+    "MP-1" : "policy-and-procedures",
+    "MP-3" : "no-rule",
+    "MP-4" : "no-rule",
+    "MP-5" : "no-rule",
+    "PE-1" : "policy-and-procedures",
+    "PE-10" : "no-rule",
+    "PE-11" : "no-rule",
+    "PE-12" : "no-rule",
+    "PE-13" : "no-rule",
+    "PE-13(1)" : "no-rule",
+    "PE-13(2)" : "no-rule",
+    "PE-14" : "no-rule",
+    "PE-15" : "no-rule",
+    "PE-16" : "no-rule",
+    "PE-17" : "no-rule",
+    "PE-2" : "no-rule",
+    "PE-22" : "no-rule",
+    "PE-23" : "no-rule",
+    "PE-3" : "no-rule",
+    "PE-3(1)" : "no-rule",
+    "PE-4" : "no-rule",
+    "PE-5" : "no-rule",
+    "PE-6" : "no-rule",
+    "PE-6(1)" : "no-rule",
+    "PE-8" : "no-rule",
+    "PE-8(3)" : "no-rule",
+    "PE-9" : "no-rule",
+    "PL-1" : "policy-and-procedures",
+    "PL-10" : "no-rule",
+    "PL-11" : "no-rule",
+    "PL-2" : "no-rule",
+    "PL-4" : "no-rule",
+    "PL-4(1)" : "no-rule",
+    "PL-7" : "no-rule",
+    "PL-8" : "no-rule",
+    "PL-8(1)" : "no-rule",
+    "PL-8(2)" : "no-rule",
+    "PL-9" : "no-rule",
+    "PS-1" : "policy-and-procedures",
+    "PS-2" : "no-rule",
+    "PS-3" : "no-rule",
+    "PS-3(4)" : "no-rule",
+    "PS-4" : "no-rule",
+    "PS-4(1)" : "no-rule",
+    "PS-5" : "no-rule",
+    "PS-6" : "no-rule",
+    "PS-6(3)" : "no-rule",
+    "PS-7" : "no-rule",
+    "PS-8" : "no-rule",
+    "PS-9" : "no-rule",
+    "RA-1" : "policy-and-procedures",
+    "RA-10" : "no-rule",
+    "RA-2" : "no-rule",
+    "RA-3" : "no-rule",
+    "RA-3(1)" : "no-rule",
+    "RA-3(2)" : "no-rule",
+    "RA-3(3)" : "no-rule",
+    "RA-5" : "no-rule",
+    "RA-5(11)" : "no-rule",
+    "RA-5(2)" : "no-rule",
+    "RA-5(4)" : "no-rule",
+    "RA-5(5)" : "no-rule",
+    "RA-7" : "no-rule",
+    "RA-9" : "no-rule",
+    "SA-1" : "policy-and-procedures",
+    "SA-10" : "no-rule",
+    "SA-10(1)" : "no-rule",
+    "SA-10(3)" : "no-rule",
+    "SA-10(7)" : "no-rule",
+    "SA-11" : "no-rule",
+    "SA-11(1)" : "no-rule",
+    "SA-15" : "no-rule",
+    "SA-15(3)" : "no-rule",
+    "SA-2" : "no-rule",
+    "SA-21" : "no-rule",
+    "SA-22" : "no-rule",
+    "SA-3" : "no-rule",
+    "SA-3(1)" : "no-rule",
+    "SA-3(2)" : "no-rule",
+    "SA-3(3)" : "no-rule",
+    "SA-4" : "no-rule",
+    "SA-4(1)" : "no-rule",
+    "SA-4(10)" : "no-rule",
+    "SA-4(2)" : "no-rule",
+    "SA-4(7)" : "no-rule",
+    "SA-4(9)" : "no-rule",
+    "SA-5" : "no-rule",
+    "SA-8" : "no-rule",
+    "SA-9" : "no-rule",
+    "SA-9(1)" : "no-rule",
+    "SA-9(2)" : "no-rule",
+    "SA-9(3)" : "no-rule",
+    "SA-9(8)" : "no-rule",
+    "SC-1" : "policy-and-procedures",
+    "SC-10" : "no-rule",
+    "SC-12" : "no-rule",
+    "SC-13" : "no-rule",
+    "SC-15" : "no-rule",
+    "SC-16" : "no-rule",
+    "SC-16(1)" : "no-rule",
+    "SC-16(2)" : "no-rule",
+    "SC-17" : "no-rule",
+    "SC-18" : "no-rule",
+    "SC-18(1)" : "no-rule",
+    "SC-18(2)" : "no-rule",
+    "SC-18(3)" : "no-rule",
+    "SC-18(4)" : "no-rule",
+    "SC-2" : "no-rule",
+    "SC-20" : "no-rule",
+    "SC-22" : "no-rule",
+    "SC-23" : "no-rule",
+    "SC-23(1)" : "no-rule",
+    "SC-23(3)" : "no-rule",
+    "SC-23(5)" : "no-rule",
+    "SC-28(1)" : "no-rule",
+    "SC-38" : "no-rule",
+    "SC-45" : "no-rule",
+    "SC-47" : "no-rule",
+    "SC-5" : "no-rule",
+    "SC-5(1)" : "no-rule",
+    "SC-5(2)" : "no-rule",
+    "SC-5(3)" : "no-rule",
+    "SC-7" : "no-rule",
+    "SC-7(11)" : "no-rule",
+    "SC-7(12)" : "no-rule",
+    "SC-7(13)" : "no-rule",
+    "SC-7(14)" : "no-rule",
+    "SC-7(25)" : "no-rule",
+    "SC-7(28)" : "no-rule",
+    "SC-7(29)" : "no-rule",
+    "SC-7(3)" : "no-rule",
+    "SC-7(4)" : "no-rule",
+    "SC-7(5)" : "no-rule",
+    "SC-7(7)" : "no-rule",
+    "SC-7(8)" : "no-rule",
+    "SC-7(9)" : "no-rule",
+    "SC-8" : "no-rule",
+    "SC-8(1)" : "no-rule",
+    "SC-8(2)" : "no-rule",
+    "SI-1" : "policy-and-procedures",
+    "SI-10" : "no-rule",
+    "SI-10(3)" : "no-rule",
+    "SI-10(6)" : "no-rule",
+    "SI-12" : "no-rule",
+    "SI-12(3)" : "no-rule",
+    "SI-15" : "no-rule",
+    "SI-16" : "no-rule",
+    "SI-2(2)" : "no-rule",
+    "SI-2(3)" : "no-rule",
+    "SI-2(4)" : "no-rule",
+    "SI-2(6)" : "no-rule",
+    "SI-3(10)" : "no-rule",
+    "SI-4" : "no-rule",
+    "SI-4(1)" : "no-rule",
+    "SI-4(10)" : "no-rule",
+    "SI-4(11)" : "no-rule",
+    "SI-4(12)" : "no-rule",
+    "SI-4(14)" : "no-rule",
+    "SI-4(15)" : "no-rule",
+    "SI-4(16)" : "no-rule",
+    "SI-4(19)" : "no-rule",
+    "SI-4(2)" : "no-rule",
+    "SI-4(20)" : "no-rule",
+    "SI-4(22)" : "no-rule",
+    "SI-4(23)" : "no-rule",
+    "SI-4(24)" : "no-rule",
+    "SI-4(4)" : "no-rule",
+    "SI-4(5)" : "no-rule",
+    "SI-5" : "no-rule",
+    "SI-7" : "no-rule",
+    "SI-7(1)" : "no-rule",
+    "SI-7(10)" : "no-rule",
+    "SI-7(7)" : "no-rule",
+    "SI-7(8)" : "no-rule",
+    "SI-7(9)" : "no-rule",
+    "SI-8" : "no-rule",
+    "SI-8(2)" : "no-rule",
+    "SR-1" : "policy-and-procedures",
+    "SR-10" : "no-rule",
+    "SR-11" : "no-rule",
+    "SR-11(1)" : "no-rule",
+    "SR-11(2)" : "no-rule",
+    "SR-12" : "no-rule",
+    "SR-2" : "no-rule",
+    "SR-2(1)" : "no-rule",
+    "SR-3" : "no-rule",
+    "SR-3(3)" : "no-rule",
+    "SR-4" : "no-rule",
+    "SR-5" : "no-rule",
+    "SR-5(2)" : "no-rule",
+    "SR-6" : "no-rule",
+    "SR-8" : "no-rule"
+  }
+}
